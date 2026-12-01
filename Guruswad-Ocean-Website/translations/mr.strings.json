@@ -3515,6 +3515,12 @@
     "terms.html"
    ]
   },
+  "News & Updates — Guruswad Ocean": {
+   "mr": "बातम्या व घडामोडी — Guruswad Ocean",
+   "pages": [
+    "(tab title)"
+   ]
+  },
   "Next": {
    "mr": "पुढे",
    "pages": [
@@ -3700,6 +3706,12 @@
     "shipping-returns.html",
     "shop.html",
     "terms.html"
+   ]
+  },
+  "Our Brands — Guruswad Ocean": {
+   "mr": "आमचे ब्रँड — Guruswad Ocean",
+   "pages": [
+    "(tab title)"
    ]
   },
   "Our FPO buys directly from member farmers, with fair prices and field support.": {
@@ -4243,6 +4255,12 @@
    "pages": [
     "brands-milletrush.html",
     "shop.html"
+   ]
+  },
+  "Products — Guruswad Ocean": {
+   "mr": "उत्पादने — Guruswad Ocean",
+   "pages": [
+    "(tab title)"
    ]
   },
   "Project / facility funding": {
@@ -6467,6 +6485,36 @@
    "pages": [
     "farmers-fpo-network.html"
    ]
+  }
+ },
+ "html": {
+  "A house of millet <em>brands</em>.": {
+   "mr": "श्रीअन्न ब्रँडचे <em>घर</em>.",
+   "note": "whole heading; <em> placed on the word Marathi emphasises, not always the last"
+  },
+  "Built for borders, not just <em>shelves</em>.": {
+   "mr": "सीमांसाठी घडवलेले, केवळ <em>शेल्फसाठी</em> नव्हे.",
+   "note": "whole heading; <em> placed on the word Marathi emphasises, not always the last"
+  },
+  "Growth that is shared at the <em>root</em>.": {
+   "mr": "<em>मुळापर्यंत</em> पोहोचणारी प्रगती.",
+   "note": "whole heading; <em> placed on the word Marathi emphasises, not always the last"
+  },
+  "Shared infrastructure, not a private <em>factory</em>.": {
+   "mr": "सामायिक पायाभूत सुविधा, खासगी <em>कारखाना</em> नव्हे.",
+   "note": "whole heading; <em> placed on the word Marathi emphasises, not always the last"
+  },
+  "The future grows in <em>millets</em>.": {
+   "mr": "भविष्य <em>श्रीअन्नांत</em> उगवते.",
+   "note": "whole heading; <em> placed on the word Marathi emphasises, not always the last"
+  },
+  "This field is still <em>growing.</em>": {
+   "mr": "हे शेत अजून <em>वाढते आहे.</em>",
+   "note": "whole heading; <em> placed on the word Marathi emphasises, not always the last"
+  },
+  "Tradition, refined by <em>research</em>.": {
+   "mr": "परंपरा, <em>संशोधनाने</em> परिष्कृत.",
+   "note": "whole heading; <em> placed on the word Marathi emphasises, not always the last"
   }
  }
 }
