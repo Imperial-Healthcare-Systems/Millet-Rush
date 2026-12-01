@@ -32,7 +32,7 @@ msgstr "मिलेटरश खरेदी करा"
 
 #: archive-gor_brand.php:10 front-page.php:107 inc/template-tags.php:77
 msgid "Our Brands"
-msgstr "आमचे ब्रँड्स"
+msgstr "आमचे ब्रँड"
 
 #: archive-gor_brand.php:10
 msgid "A house of millet <em>brands</em>."
@@ -91,15 +91,15 @@ msgstr "आमच्याविषयी"
 
 #: footer.php:35 inc/template-tags.php:75
 msgid "Manufacturing"
-msgstr "उत्पादन"
+msgstr "प्रक्रिया व निर्मिती"
 
 #: footer.php:36 front-page.php:148 inc/post-types.php:157
 msgid "Farmers & FPO Network"
-msgstr "शेतकरी व एफपीओ नेटवर्क"
+msgstr "शेतकरी व उत्पादक कंपनी"
 
 #: footer.php:37 inc/post-types.php:160 inc/template-tags.php:93
 msgid "News & Updates"
-msgstr "बातम्या व अपडेट्स"
+msgstr "बातम्या व घडामोडी"
 
 #: footer.php:38 inc/post-types.php:159 inc/template-tags.php:94
 msgid "Contact Us"
@@ -443,7 +443,7 @@ msgstr ""
 #: front-page.php:166 inc/post-types.php:155
 #: page-templates/template-manufacturing.php:11
 msgid "Manufacturing & Processing"
-msgstr "उत्पादन व प्रक्रिया"
+msgstr "प्रक्रिया व निर्मिती"
 
 #: front-page.php:167
 msgid "Tradition, refined by research."
@@ -903,7 +903,7 @@ msgstr "उत्पादने"
 
 #: inc/template-tags.php:78
 msgid "Farmers & FPO"
-msgstr "शेतकरी व एफपीओ"
+msgstr "शेतकरी नेटवर्क"
 
 #: inc/template-tags.php:154
 msgid "Sorghum Puffs — Classic Salted"
