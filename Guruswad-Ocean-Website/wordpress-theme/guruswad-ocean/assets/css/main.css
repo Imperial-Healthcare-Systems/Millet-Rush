@@ -199,7 +199,16 @@ body::after {
 .menu-toggle span { width: 24px; height: 1.5px; background: currentColor; transition: transform var(--t-std) var(--ease-lux), opacity var(--t-micro); }
 .menu-open .menu-toggle span:first-child { transform: translateY(3.75px) rotate(45deg); }
 .menu-open .menu-toggle span:last-child { transform: translateY(-3.75px) rotate(-45deg); }
-@media (max-width: 1320px) { .primary-nav { display: none; } }
+/* Was 1320px, which hid the whole menu on a 1280 or 1366 laptop — the two
+   commonest sizes there are — leaving a logo and a hamburger. Eight items do
+   fit below that, but only on a tighter rhythm, which is what the second rule
+   sets. Below 1180px the hamburger takes over as before. */
+@media (max-width: 1180px) { .primary-nav { display: none; } }
+@media (min-width: 1181px) and (max-width: 1400px) {
+  .primary-nav ul { gap: .95rem; }
+  .primary-nav a { font-size: .775rem; letter-spacing: .02em; }
+  .header-utils { gap: .35rem; }
+}
 @media (max-width: 760px) { .header-cta, .header-utils .lang-switch, .header-utils .icon-btn:not([data-cart-open]) { display: none; } }
 
 /* Full-screen menu */

@@ -57,6 +57,7 @@ defined( 'ABSPATH' ) || exit;
 				<?php gor_menu( 'footer', array(
 					__( 'About Us', 'guruswad' )              => gor_page_url( 'about-us' ),
 					__( 'Manufacturing', 'guruswad' )         => gor_page_url( 'manufacturing' ),
+					__( 'Common Facility Centre', 'guruswad' ) => gor_org_link( 'cfc' ),
 					__( 'Farmers & FPO Network', 'guruswad' ) => gor_page_url( 'farmers-fpo-network' ),
 					__( 'News & Updates', 'guruswad' )        => gor_page_url( 'news' ),
 					__( 'Contact Us', 'guruswad' )            => gor_page_url( 'contact-us' ),

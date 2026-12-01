@@ -70,9 +70,14 @@ function gor_whatsapp_url( $msg = '' ) {
  */
 function gor_default_menu() {
 	return array(
+		// Home leads, as the client asked, and the bar itself now shows from
+		// 1181px rather than 1321px so a laptop sees the menu instead of a
+		// hamburger (main.css, section 5).
+		__( 'Home', 'guruswad' )          => home_url( '/' ),
 		__( 'About', 'guruswad' )         => gor_page_url( 'about-us' ),
 		__( 'Products', 'guruswad' )      => gor_shop_url(),
 		__( 'Manufacturing', 'guruswad' ) => gor_page_url( 'manufacturing' ),
+		__( 'CFC', 'guruswad' )           => gor_org_link( 'cfc' ),
 		__( 'Import & Export', 'guruswad' ) => gor_page_url( 'import-export' ),
 		__( 'Our Brands', 'guruswad' )    => get_post_type_archive_link( 'gor_brand' ) ? get_post_type_archive_link( 'gor_brand' ) : home_url( '/brands/' ),
 		__( 'Farmers & FPO', 'guruswad' ) => gor_page_url( 'farmers-fpo-network' ),
@@ -85,9 +90,17 @@ function gor_default_menu() {
  * @return array
  */
 function gor_default_mega_menu() {
+	// gor_default_menu() already begins with Home; prepending it here as well
+	// listed it twice.
+	$gor_mega = gor_default_menu();
+	// The mega menu has room to spell the CFC out in full.
+	$gor_cfc = gor_org_link( 'cfc' );
+	if ( $gor_cfc ) {
+		unset( $gor_mega[ __( 'CFC', 'guruswad' ) ] );
+		$gor_mega[ __( 'Common Facility Centre', 'guruswad' ) ] = $gor_cfc;
+	}
 	return array_merge(
-		array( __( 'Home', 'guruswad' ) => home_url( '/' ) ),
-		gor_default_menu(),
+		$gor_mega,
 		array(
 			__( 'Investment & Partnership', 'guruswad' ) => gor_page_url( 'investment-partnership' ),
 			__( 'News & Updates', 'guruswad' )           => gor_page_url( 'news' ),
@@ -110,6 +123,12 @@ function gor_menu( $location, $fallback, $class = '' ) {
 	}
 	echo '<ul class="' . esc_attr( $class ) . '">';
 	foreach ( $fallback as $label => $url ) {
+		// A fallback entry can resolve to nothing — gor_org_link() returns ''
+		// until the page it names exists. An empty href renders as a link to
+		// the current page, which is worse than no entry at all.
+		if ( '' === $url || null === $url ) {
+			continue;
+		}
 		echo '<li><a href="' . esc_url( $url ) . '">' . esc_html( $label ) . '</a></li>';
 	}
 	echo '</ul>';
