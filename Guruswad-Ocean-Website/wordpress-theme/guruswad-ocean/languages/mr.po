@@ -12,15 +12,15 @@ msgstr ""
 
 #: 404.php:15
 msgid "This field is still"
-msgstr ""
+msgstr "हे क्षेत्र अद्याप"
 
 #: 404.php:15
 msgid "growing."
-msgstr ""
+msgstr "वाढत आहे."
 
 #: 404.php:16
 msgid "The page you were looking for has moved or does not exist."
-msgstr ""
+msgstr "आपण शोधत असलेले पान हलवले आहे किंवा अस्तित्वात नाही."
 
 #: 404.php:17
 msgid "Back home"
@@ -46,7 +46,7 @@ msgstr ""
 
 #: archive-gor_brand.php:22
 msgid "Explore"
-msgstr "पाहा"
+msgstr "अधिक पाहा"
 
 #: archive-gor_brand.php:29
 msgid "Enter the brand world"
@@ -54,7 +54,7 @@ msgstr "ब्रँडच्या विश्वात प्रवेश क
 
 #: archive-gor_brand.php:36
 msgid "More brands are on the way."
-msgstr ""
+msgstr "आणखी ब्रँड लवकरच येत आहेत."
 
 #: footer.php:16
 msgid "From Soil to Signature"
@@ -438,7 +438,7 @@ msgstr "नेटवर्कची ओळख करून घ्या"
 
 #: front-page.php:164
 msgid "Processing unit — replace with facility photography"
-msgstr ""
+msgstr "प्रक्रिया युनिट — सुविधेच्या छायाचित्राने बदला"
 
 #: front-page.php:166 inc/post-types.php:155
 #: page-templates/template-manufacturing.php:11
@@ -519,7 +519,7 @@ msgstr "कृषी · अन्न · जागतिक व्यापार
 
 #: header.php:32
 msgid "Primary"
-msgstr ""
+msgstr "मुख्य"
 
 #: header.php:38 index.php:26
 msgid "Search"
@@ -535,7 +535,7 @@ msgstr "मेनू"
 
 #: header.php:53
 msgid "Full menu"
-msgstr ""
+msgstr "संपूर्ण मेनू"
 
 #: header.php:56
 msgid ""
@@ -549,7 +549,7 @@ msgstr "निर्यात कोटेशन"
 
 #: inc/customizer.php:63
 msgid "Guruswad Ocean"
-msgstr ""
+msgstr "Guruswad Ocean"
 
 #: inc/customizer.php:66
 msgid "Business details"
@@ -625,7 +625,7 @@ msgstr ""
 
 #: inc/customizer.php:89 page-templates/template-export.php:20
 msgid "Import enquiries"
-msgstr ""
+msgstr "आयात चौकशी"
 
 #: inc/customizer.php:90
 msgid "Investor enquiries"
@@ -695,7 +695,7 @@ msgstr ""
 
 #: inc/enquiries.php:44 template-parts/rfq-form.php:41
 msgid "Packaging"
-msgstr ""
+msgstr "पॅकेजिंग"
 
 #: inc/enquiries.php:45
 msgid "Incoterm"
@@ -708,7 +708,7 @@ msgstr "गंतव्य बंदर"
 
 #: inc/enquiries.php:47 template-parts/rfq-form.php:42
 msgid "Timeline"
-msgstr ""
+msgstr "कालमर्यादा"
 
 #: inc/enquiries.php:48
 msgid "Investment range"
@@ -753,7 +753,7 @@ msgstr ""
 #: inc/enquiries.php:150
 #, php-format
 msgid "Thank you for contacting %s"
-msgstr ""
+msgstr "%s शी संपर्क साधल्याबद्दल धन्यवाद"
 
 #: inc/enquiries.php:174 inc/enquiries.php:217
 msgid "Status"
@@ -907,12 +907,12 @@ msgstr "शेतकरी नेटवर्क"
 
 #: inc/template-tags.php:154
 msgid "Sorghum Puffs — Classic Salted"
-msgstr ""
+msgstr "ज्वारी पफ्स — क्लासिक सॉल्टेड"
 
 #: inc/template-tags.php:154 inc/template-tags.php:155
 #: inc/template-tags.php:156
 msgid "Jowar · Puffed snack"
-msgstr ""
+msgstr "ज्वारी · पफ स्नॅक"
 
 #: inc/template-tags.php:154
 msgid "Bestseller"
@@ -920,7 +920,7 @@ msgstr "सर्वाधिक विक्री"
 
 #: inc/template-tags.php:155
 msgid "Sorghum Puffs — Peri-Peri"
-msgstr ""
+msgstr "ज्वारी पफ्स — पेरी-पेरी"
 
 #: inc/template-tags.php:155
 msgid "New"
@@ -928,15 +928,15 @@ msgstr "नवीन"
 
 #: inc/template-tags.php:156
 msgid "Sorghum Puffs — Desi Masala"
-msgstr ""
+msgstr "ज्वारी पफ्स — देसी मसाला"
 
 #: inc/template-tags.php:157
 msgid "Pearl Millet Flour"
-msgstr ""
+msgstr "बाजरी पीठ"
 
 #: inc/template-tags.php:157
 msgid "Bajra · Stone-ground"
-msgstr ""
+msgstr "बाजरी · जात्यावर दळलेले"
 
 #: inc/template-tags.php:172
 msgid "Offer"
@@ -944,7 +944,7 @@ msgstr "ऑफर"
 
 #: inc/template-tags.php:172
 msgid "Signature"
-msgstr ""
+msgstr "स्वाक्षरी"
 
 #: inc/template-tags.php:178 inc/template-tags.php:197
 msgid "View"
@@ -956,7 +956,7 @@ msgstr "कार्टमध्ये टाका"
 
 #: inc/woocommerce.php:37
 msgid "Millet type"
-msgstr ""
+msgstr "श्रीअन्नाचा प्रकार"
 
 #: inc/woocommerce.php:37
 msgid "e.g. Sorghum (Jowar)"
@@ -964,7 +964,7 @@ msgstr ""
 
 #: inc/woocommerce.php:38
 msgid "Sourcing region"
-msgstr ""
+msgstr "खरेदीचा प्रदेश"
 
 #: inc/woocommerce.php:38
 msgid "e.g. FPO villages, Maharashtra"
@@ -972,7 +972,7 @@ msgstr ""
 
 #: inc/woocommerce.php:39
 msgid "Pack sizes available"
-msgstr ""
+msgstr "उपलब्ध पॅक आकार"
 
 #: inc/woocommerce.php:39
 msgid "e.g. 70 g, 200 g, 1 kg, 10 kg bulk"
@@ -980,7 +980,7 @@ msgstr ""
 
 #: inc/woocommerce.php:40
 msgid "Shelf life"
-msgstr ""
+msgstr "टिकवणक्षमता"
 
 #: inc/woocommerce.php:40
 msgid "e.g. 6 months"
@@ -988,7 +988,7 @@ msgstr ""
 
 #: inc/woocommerce.php:41
 msgid "Storage"
-msgstr ""
+msgstr "साठवण"
 
 #: inc/woocommerce.php:41
 msgid "e.g. Store in a cool, dry place"
@@ -996,11 +996,11 @@ msgstr ""
 
 #: inc/woocommerce.php:42
 msgid "HS code (export)"
-msgstr ""
+msgstr "एचएस कोड (निर्यात)"
 
 #: inc/woocommerce.php:43
 msgid "Export MOQ"
-msgstr ""
+msgstr "किमान निर्यात ऑर्डर"
 
 #: inc/woocommerce.php:43
 msgid "e.g. 1 × 20ft container"
@@ -1029,7 +1029,7 @@ msgstr "घाऊक चौकशी"
 #: inc/woocommerce.php:96
 #, php-format
 msgid "Hi, I am interested in %s"
-msgstr ""
+msgstr "नमस्कार, मला %s मध्ये स्वारस्य आहे"
 
 #: inc/woocommerce.php:96
 msgid "Ask on WhatsApp"
@@ -1057,7 +1057,7 @@ msgstr "प्रत्येक दाण्याला नाव आहे, �
 
 #: inc/woocommerce.php:121
 msgid "Sourced directly from our Farmer Producer Company network."
-msgstr ""
+msgstr "आमच्या शेतकरी उत्पादक कंपनी नेटवर्ककडून थेट खरेदी."
 
 #: inc/woocommerce.php:123
 msgid "Meet our farmers"
@@ -1085,20 +1085,20 @@ msgstr "आपली कार्ट"
 
 #: inc/woocommerce.php:215
 msgid "Close cart"
-msgstr ""
+msgstr "कार्ट बंद करा"
 
 #: inc/woocommerce.php:227
 msgid "GSTIN (for business invoice, optional)"
-msgstr ""
+msgstr "GSTIN (व्यवसाय बिलासाठी, ऐच्छिक)"
 
 #: inc/woocommerce.php:240
 msgid "Please enter a valid 15-character GSTIN."
-msgstr ""
+msgstr "कृपया वैध 15-अंकी GSTIN टाका."
 
 #: index.php:13
 #, php-format
 msgid "Results for “%s”"
-msgstr ""
+msgstr "“%s” साठी निकाल"
 
 #: index.php:17
 msgid "News & <em>Updates</em>"
@@ -1110,11 +1110,11 @@ msgstr "मिलेट जर्नल"
 
 #: index.php:19
 msgid "Company news, trade fairs, farmer stories and everything millets."
-msgstr ""
+msgstr "कंपनीच्या बातम्या, व्यापार मेळावे, शेतकऱ्यांच्या कहाण्या आणि श्रीअन्नांविषयी सर्व काही."
 
 #: index.php:25
 msgid "Search products, news, stories…"
-msgstr ""
+msgstr "उत्पादने, बातम्या, कहाण्या शोधा…"
 
 #: index.php:36 page-templates/template-farmers.php:57
 msgid "Read"
@@ -1126,7 +1126,7 @@ msgstr "मिनिटांचे वाचन"
 
 #: index.php:55
 msgid "Nothing here yet. Please check back soon."
-msgstr ""
+msgstr "येथे अद्याप काही नाही. कृपया लवकरच पुन्हा पाहा."
 
 #: page-templates/template-about.php:11
 msgid "An ancient grain. A modern <em>company</em>."
@@ -1141,7 +1141,7 @@ msgstr ""
 
 #: page-templates/template-about.php:17
 msgid "Founder’s note"
-msgstr ""
+msgstr "संस्थापकांचे मनोगत"
 
 #: page-templates/template-about.php:18
 msgid ""
@@ -1151,7 +1151,7 @@ msgstr ""
 
 #: page-templates/template-about.php:18
 msgid "Founder & Managing Director"
-msgstr ""
+msgstr "संस्थापक व व्यवस्थापकीय संचालक"
 
 #: page-templates/template-about.php:25
 msgid ""
@@ -1213,51 +1213,51 @@ msgstr ""
 
 #: page-templates/template-about.php:67
 msgid "The people behind the grain."
-msgstr ""
+msgstr "धान्यामागील माणसे."
 
 #: page-templates/template-about.php:83
 msgid "Expansion roadmap"
-msgstr ""
+msgstr "विस्ताराचा आराखडा"
 
 #: page-templates/template-about.php:83
 msgid "Now. Next. Future."
-msgstr ""
+msgstr "आता. पुढे. भविष्य."
 
 #: page-templates/template-about.php:85
 msgid "Now"
-msgstr ""
+msgstr "आता"
 
 #: page-templates/template-about.php:85
 msgid "Build the core"
-msgstr ""
+msgstr "पाया भक्कम करणे"
 
 #: page-templates/template-about.php:85
 msgid "FPO sourcing, millet processing and the MilletRush brand in India."
-msgstr ""
+msgstr "एफपीओमार्फत खरेदी, श्रीअन्न प्रक्रिया आणि भारतात MilletRush ब्रँड."
 
 #: page-templates/template-about.php:86
 msgid "Next"
-msgstr ""
+msgstr "पुढे"
 
 #: page-templates/template-about.php:86
 msgid "Scale and export"
-msgstr ""
+msgstr "विस्तार व निर्यात"
 
 #: page-templates/template-about.php:86
 msgid "New product lines, wider distribution and first export markets."
-msgstr ""
+msgstr "नव्या उत्पादन श्रेणी, व्यापक वितरण आणि पहिल्या निर्यात बाजारपेठा."
 
 #: page-templates/template-about.php:87
 msgid "Future"
-msgstr ""
+msgstr "भविष्य"
 
 #: page-templates/template-about.php:87
 msgid "A global millet house"
-msgstr ""
+msgstr "एक जागतिक श्रीअन्न समूह"
 
 #: page-templates/template-about.php:87
 msgid "A portfolio of brands and partnerships across international markets."
-msgstr ""
+msgstr "आंतरराष्ट्रीय बाजारपेठांतील ब्रँड व भागीदाऱ्यांचा समूह."
 
 #: page-templates/template-contact.php:11
 msgid "Let’s <em>talk</em>."
@@ -1289,7 +1289,7 @@ msgstr ""
 
 #: page-templates/template-export.php:17
 msgid "Export catalogue"
-msgstr ""
+msgstr "निर्यात सूची"
 
 #: page-templates/template-export.php:17
 msgid ""
@@ -1298,35 +1298,35 @@ msgstr ""
 
 #: page-templates/template-export.php:18
 msgid "Download PDF"
-msgstr ""
+msgstr "PDF डाउनलोड करा"
 
 #: page-templates/template-export.php:18
 msgid "Browse products"
-msgstr ""
+msgstr "उत्पादने पाहा"
 
 #: page-templates/template-export.php:19
 msgid "Private label & packaging"
-msgstr ""
+msgstr "प्रायव्हेट लेबल व पॅकेजिंग"
 
 #: page-templates/template-export.php:19
 msgid "Your brand, our millets — retail packs, bulk bags and custom formats."
-msgstr ""
+msgstr "आपला ब्रँड, आमची श्रीअन्ने — किरकोळ पॅक, घाऊक बॅग्ज आणि सानुकूल स्वरूप."
 
 #: page-templates/template-export.php:19
 msgid "Discuss"
-msgstr ""
+msgstr "चर्चा करा"
 
 #: page-templates/template-export.php:20
 msgid "Sourcing products and inputs into India through trusted partners."
-msgstr ""
+msgstr "विश्वासार्ह भागीदारांमार्फत भारतात उत्पादने व निविष्ठांची आयात."
 
 #: page-templates/template-export.php:27
 msgid "Markets"
-msgstr ""
+msgstr "बाजारपेठा"
 
 #: page-templates/template-export.php:27
 msgid "From Maharashtra to the world."
-msgstr ""
+msgstr "महाराष्ट्रातून जगाकडे."
 
 #: page-templates/template-farmers.php:11
 msgid "Growth that is shared at the <em>root</em>."
@@ -1340,7 +1340,7 @@ msgstr ""
 
 #: page-templates/template-farmers.php:27
 msgid "Farmer portrait — add with consent"
-msgstr ""
+msgstr "शेतकऱ्याचे छायाचित्र — संमतीने जोडा"
 
 #: page-templates/template-farmers.php:29
 msgid ""
@@ -1350,11 +1350,11 @@ msgstr ""
 
 #: page-templates/template-farmers.php:36
 msgid "What we do together"
-msgstr ""
+msgstr "आम्ही एकत्र काय करतो"
 
 #: page-templates/template-farmers.php:36
 msgid "An ecosystem, not a supply chain."
-msgstr ""
+msgstr "पुरवठा साखळी नव्हे, एक परिसंस्था."
 
 #: page-templates/template-farmers.php:38
 msgid "Direct sourcing"
@@ -1362,11 +1362,11 @@ msgstr "थेट खरेदी"
 
 #: page-templates/template-farmers.php:38
 msgid "Fair, transparent procurement straight from member farmers."
-msgstr ""
+msgstr "सभासद शेतकऱ्यांकडून थेट, योग्य व पारदर्शक खरेदी."
 
 #: page-templates/template-farmers.php:39
 msgid "Self-help groups engaged in processing and value addition."
-msgstr ""
+msgstr "प्रक्रिया व मूल्यवर्धनात सहभागी महिला बचत गट."
 
 #: page-templates/template-farmers.php:40
 msgid "Entrepreneurs"
@@ -1374,7 +1374,7 @@ msgstr "उद्योजक"
 
 #: page-templates/template-farmers.php:40
 msgid "Small rural enterprises building millet businesses."
-msgstr ""
+msgstr "श्रीअन्न व्यवसाय उभारणारे छोटे ग्रामीण उद्योग."
 
 #: page-templates/template-farmers.php:41
 msgid "Farmer development"
@@ -1382,7 +1382,7 @@ msgstr "शेतकरी विकास"
 
 #: page-templates/template-farmers.php:41
 msgid "Training, better seed and climate-smart practices."
-msgstr ""
+msgstr "प्रशिक्षण, उत्तम बियाणे आणि हवामान-स्मार्ट पद्धती."
 
 #: page-templates/template-farmers.php:42
 msgid "Value addition"
@@ -1390,7 +1390,7 @@ msgstr "मूल्यवर्धन"
 
 #: page-templates/template-farmers.php:42
 msgid "Turning raw millets into higher-value products."
-msgstr ""
+msgstr "कच्च्या श्रीअन्नांचे अधिक मूल्याच्या उत्पादनांत रूपांतर."
 
 #: page-templates/template-farmers.php:43
 msgid "Join the network"
@@ -1402,11 +1402,11 @@ msgstr "शेतकरी आम्हाला थेट कॉल किं�
 
 #: page-templates/template-farmers.php:54
 msgid "Stories"
-msgstr ""
+msgstr "कहाण्या"
 
 #: page-templates/template-farmers.php:54
 msgid "Voices from the field."
-msgstr ""
+msgstr "शेतातील आवाज."
 
 #: page-templates/template-investment.php:11
 msgid "The future grows in <em>millets</em>."
@@ -1420,15 +1420,15 @@ msgstr ""
 
 #: page-templates/template-investment.php:16
 msgid "The opportunity"
-msgstr ""
+msgstr "संधी"
 
 #: page-templates/template-investment.php:16
 msgid "Why millets. Why now. Why us."
-msgstr ""
+msgstr "श्रीअन्नेच का. आताच का. आम्हीच का."
 
 #: page-templates/template-investment.php:18
 msgid "A growing global category"
-msgstr ""
+msgstr "वेगाने वाढणारे जागतिक क्षेत्र"
 
 #: page-templates/template-investment.php:18
 msgid ""
@@ -1438,7 +1438,7 @@ msgstr ""
 
 #: page-templates/template-investment.php:19
 msgid "Secure sourcing"
-msgstr ""
+msgstr "निश्चित पुरवठा"
 
 #: page-templates/template-investment.php:19
 #, php-format
@@ -1448,7 +1448,7 @@ msgstr ""
 
 #: page-templates/template-investment.php:20
 msgid "Science & brands"
-msgstr ""
+msgstr "विज्ञान व ब्रँड"
 
 #: page-templates/template-investment.php:20
 msgid ""
@@ -1458,11 +1458,11 @@ msgstr ""
 
 #: page-templates/template-investment.php:27
 msgid "Partnership models"
-msgstr ""
+msgstr "भागीदारीचे प्रकार"
 
 #: page-templates/template-investment.php:27
 msgid "Ways to grow together."
-msgstr ""
+msgstr "एकत्र वाढण्याचे मार्ग."
 
 #: page-templates/template-investment.php:29
 #: template-parts/enquiry-form.php:66
@@ -1486,7 +1486,7 @@ msgstr "तंत्रज्ञान"
 
 #: page-templates/template-investment.php:29
 msgid "Export partnerships"
-msgstr ""
+msgstr "निर्यात भागीदाऱ्या"
 
 #: page-templates/template-investment.php:29
 #: template-parts/enquiry-form.php:64
@@ -1505,67 +1505,67 @@ msgstr ""
 
 #: page-templates/template-manufacturing.php:16
 msgid "The process"
-msgstr ""
+msgstr "प्रक्रिया"
 
 #: page-templates/template-manufacturing.php:16
 msgid "Six steps. Zero shortcuts."
-msgstr ""
+msgstr "सहा टप्पे. एकही शॉर्टकट नाही."
 
 #: page-templates/template-manufacturing.php:20
 msgid "Cleaning"
-msgstr ""
+msgstr "स्वच्छता"
 
 #: page-templates/template-manufacturing.php:20
 msgid "Removal of stones, dust and foreign matter."
-msgstr ""
+msgstr "दगड, धूळ व परकीय घटक काढून टाकणे."
 
 #: page-templates/template-manufacturing.php:21
 msgid "Grading"
-msgstr ""
+msgstr "प्रतवारी"
 
 #: page-templates/template-manufacturing.php:21
 msgid "Sorting by size and quality for uniform processing."
-msgstr ""
+msgstr "एकसमान प्रक्रियेसाठी आकार व गुणवत्तेनुसार वर्गीकरण."
 
 #: page-templates/template-manufacturing.php:22
 msgid "De-hulling"
-msgstr ""
+msgstr "टरफल काढणे"
 
 #: page-templates/template-manufacturing.php:22
 msgid "Removing the outer husk while keeping nutrition."
-msgstr ""
+msgstr "पोषण टिकवून बाहेरचे टरफल काढणे."
 
 #: page-templates/template-manufacturing.php:23
 msgid "Puffing, milling and value-added production."
-msgstr ""
+msgstr "पफिंग, दळण आणि मूल्यवर्धित उत्पादन."
 
 #: page-templates/template-manufacturing.php:24
 msgid "Quality control"
-msgstr ""
+msgstr "गुणवत्ता नियंत्रण"
 
 #: page-templates/template-manufacturing.php:24
 msgid "Batch checks for safety, moisture and taste."
-msgstr ""
+msgstr "सुरक्षा, आर्द्रता व चवीसाठी बॅच तपासणी."
 
 #: page-templates/template-manufacturing.php:25
 msgid "Packing"
-msgstr ""
+msgstr "पॅकिंग"
 
 #: page-templates/template-manufacturing.php:25
 msgid "Retail, bulk and export-grade packaging."
-msgstr ""
+msgstr "किरकोळ, घाऊक व निर्यात दर्जाचे पॅकेजिंग."
 
 #: page-templates/template-manufacturing.php:37
 msgid "Facility & machinery — add photos"
-msgstr ""
+msgstr "सुविधा व यंत्रसामग्री — छायाचित्रे जोडा"
 
 #: page-templates/template-manufacturing.php:39
 msgid "Infrastructure"
-msgstr ""
+msgstr "पायाभूत सुविधा"
 
 #: page-templates/template-manufacturing.php:40
 msgid "Built for consistency at scale."
-msgstr ""
+msgstr "मोठ्या प्रमाणात सातत्यासाठी उभारलेले."
 
 #: page-templates/template-manufacturing.php:46
 msgid ""
@@ -1591,23 +1591,23 @@ msgstr ""
 
 #: page-templates/template-manufacturing.php:63
 msgid "Product development"
-msgstr ""
+msgstr "उत्पादन विकास"
 
 #: page-templates/template-manufacturing.php:63
 msgid "New millet formats, recipes and shelf-life studies."
-msgstr ""
+msgstr "नवी श्रीअन्न रूपे, पाककृती आणि टिकवणक्षमतेचा अभ्यास."
 
 #: page-templates/template-manufacturing.php:64
 msgid "Quality & safety"
-msgstr ""
+msgstr "गुणवत्ता व सुरक्षा"
 
 #: page-templates/template-manufacturing.php:64
 msgid "Documented standards and testing at every batch."
-msgstr ""
+msgstr "नोंदवलेली मानके आणि प्रत्येक बॅचची तपासणी."
 
 #: single-gor_brand.php:19
 msgid "A Guruswad Ocean brand"
-msgstr ""
+msgstr "Guruswad Ocean चा ब्रँड"
 
 #: single-gor_brand.php:22
 msgid "Shop the range"
@@ -1619,11 +1619,11 @@ msgstr "घाऊक व व्यापार"
 
 #: single-gor_brand.php:44
 msgid "The range"
-msgstr ""
+msgstr "श्रेणी"
 
 #: single-gor_brand.php:44
 msgid "Made to be reached for, every day."
-msgstr ""
+msgstr "रोज हात पोहोचावा असे घडवलेले."
 
 #: template-parts/cta-band.php:12
 msgid "Invest & Partner"
@@ -1718,11 +1718,11 @@ msgstr "पसंतीचा इन्कोटर्म"
 
 #: template-parts/enquiry-form.php:64
 msgid "Equity partnership"
-msgstr ""
+msgstr "समभाग भागीदारी"
 
 #: template-parts/enquiry-form.php:64
 msgid "Project / facility funding"
-msgstr ""
+msgstr "प्रकल्प / सुविधा निधी"
 
 #: template-parts/enquiry-form.php:64
 msgid "Other"
@@ -1734,31 +1734,31 @@ msgstr "स्वारस्याचे क्षेत्र"
 
 #: template-parts/enquiry-form.php:65
 msgid "Individual investor"
-msgstr ""
+msgstr "वैयक्तिक गुंतवणूकदार"
 
 #: template-parts/enquiry-form.php:65
 msgid "Fund / institution"
-msgstr ""
+msgstr "फंड / संस्था"
 
 #: template-parts/enquiry-form.php:65
 msgid "Corporate"
-msgstr ""
+msgstr "कॉर्पोरेट"
 
 #: template-parts/enquiry-form.php:65
 msgid "Distributor / retailer"
-msgstr ""
+msgstr "वितरक / किरकोळ विक्रेता"
 
 #: template-parts/enquiry-form.php:65
 msgid "Government / NGO"
-msgstr ""
+msgstr "शासकीय / स्वयंसेवी संस्था"
 
 #: template-parts/enquiry-form.php:66
 msgid "Retail / modern trade"
-msgstr ""
+msgstr "किरकोळ / मॉडर्न ट्रेड"
 
 #: template-parts/enquiry-form.php:66
 msgid "Export partnership"
-msgstr ""
+msgstr "निर्यात भागीदारी"
 
 #: template-parts/enquiry-form.php:68
 msgid "Your message"
@@ -1778,103 +1778,103 @@ msgstr "चौकशी पाठवा"
 
 #: template-parts/rfq-form.php:12
 msgid "Request for Quotation"
-msgstr ""
+msgstr "कोटेशनसाठी विनंती"
 
 #: template-parts/rfq-form.php:13
 msgid "Tell us what you need. We’ll quote within two working days."
-msgstr ""
+msgstr "आपल्याला काय हवे ते सांगा. दोन कामकाजाच्या दिवसांत कोटेशन देऊ."
 
 #: template-parts/rfq-form.php:15
 msgid "Export-grade millets and millet products"
-msgstr ""
+msgstr "निर्यात दर्जाची श्रीअन्ने व श्रीअन्न उत्पादने"
 
 #: template-parts/rfq-form.php:16
 msgid "Retail packs, bulk bags or private label"
-msgstr ""
+msgstr "किरकोळ पॅक, घाऊक बॅग्ज किंवा प्रायव्हेट लेबल"
 
 #: template-parts/rfq-form.php:17
 msgid "Samples available on request"
-msgstr ""
+msgstr "विनंतीनुसार नमुने उपलब्ध"
 
 #: template-parts/rfq-form.php:18
 msgid "No online payment needed to enquire"
-msgstr ""
+msgstr "चौकशीसाठी ऑनलाइन पैसे भरण्याची गरज नाही"
 
 #: template-parts/rfq-form.php:23
 msgid "Thank you — your RFQ has been received."
-msgstr ""
+msgstr "धन्यवाद — तुमची कोटेशन विनंती मिळाली आहे."
 
 #: template-parts/rfq-form.php:25
 msgid "Please complete the required fields and try again."
-msgstr ""
+msgstr "कृपया आवश्यक माहिती भरा आणि पुन्हा प्रयत्न करा."
 
 #: template-parts/rfq-form.php:35
 msgid "1 · Product"
-msgstr ""
+msgstr "१ · उत्पादन"
 
 #: template-parts/rfq-form.php:36
 msgid "Product(s) *"
-msgstr ""
+msgstr "उत्पादन(ने) *"
 
 #: template-parts/rfq-form.php:36
 msgid "e.g. Sorghum puffs, pearl millet grain, millet flour"
-msgstr ""
+msgstr "उदा. ज्वारी पफ्स, बाजरी धान्य, श्रीअन्न पीठ"
 
 #: template-parts/rfq-form.php:39
 msgid "2 · Volume & packaging"
-msgstr ""
+msgstr "२ · प्रमाण व पॅकेजिंग"
 
 #: template-parts/rfq-form.php:40
 msgid "Quantity *"
-msgstr ""
+msgstr "प्रमाण *"
 
 #: template-parts/rfq-form.php:41
 msgid "Retail packs"
-msgstr ""
+msgstr "किरकोळ पॅक"
 
 #: template-parts/rfq-form.php:41
 msgid "Bulk bags"
-msgstr ""
+msgstr "घाऊक बॅग्ज"
 
 #: template-parts/rfq-form.php:41
 msgid "Custom"
-msgstr ""
+msgstr "सानुकूल"
 
 #: template-parts/rfq-form.php:42
 msgid "Immediately"
-msgstr ""
+msgstr "तातडीने"
 
 #: template-parts/rfq-form.php:42
 msgid "1–3 months"
-msgstr ""
+msgstr "१–३ महिने"
 
 #: template-parts/rfq-form.php:42
 msgid "3–6 months"
-msgstr ""
+msgstr "३–६ महिने"
 
 #: template-parts/rfq-form.php:42
 msgid "Exploring"
-msgstr ""
+msgstr "विचाराधीन"
 
 #: template-parts/rfq-form.php:45
 msgid "3 · Destination"
-msgstr ""
+msgstr "३ · गंतव्यस्थान"
 
 #: template-parts/rfq-form.php:46
 msgid "Destination country *"
-msgstr ""
+msgstr "गंतव्य देश *"
 
 #: template-parts/rfq-form.php:51
 msgid "4 · Your details"
-msgstr ""
+msgstr "४ · आपली माहिती"
 
 #: template-parts/rfq-form.php:56
 msgid "Specifications or notes"
-msgstr ""
+msgstr "तपशील किंवा टिपा"
 
 #: template-parts/rfq-form.php:57
 msgid "I agree to be contacted about this request."
-msgstr ""
+msgstr "या विनंतीबाबत माझ्याशी संपर्क साधण्यास माझी संमती आहे."
 
 #: template-parts/rfq-form.php:61
 msgid "Back"
@@ -1890,7 +1890,7 @@ msgstr "कोटेशन विनंती पाठवा"
 
 #: template-parts/trade-map.php:11
 msgid "Routes from Maharashtra, India to export markets"
-msgstr ""
+msgstr "महाराष्ट्र, भारतातून निर्यात बाजारपेठांकडे जाणारे मार्ग"
 
 #: template-parts/trade-map.php:14
 msgid "UAE"
@@ -1935,3 +1935,7 @@ msgstr "उत्पादन श्रेणी"
 #: woocommerce.php:17
 msgid "All"
 msgstr "सर्व"
+
+#: template-parts/trade-map.php
+msgid "Export routes from Maharashtra, India"
+msgstr "महाराष्ट्र, भारतातून निर्यात मार्ग"

@@ -771,15 +771,23 @@
       q = (q || '').trim().toLowerCase();
       if (q.length < 2) { results.removeAttribute('data-state'); return; }
 
+      /* The keyword field is written in English on both builds, which is
+         deliberate — an English typist still finds a Marathi page. The
+         description is translated, so matching it too is what lets a Marathi
+         typist search in Marathi beyond the page titles. */
       var hits = index.filter(function (p) {
-        return (p.t + ' ' + (p.k || '')).toLowerCase().indexOf(q) !== -1;
+        return (p.t + ' ' + (p.d || '') + ' ' + (p.k || ''))
+          .toLowerCase().indexOf(q) !== -1;
       }).slice(0, 8);
 
       if (!hits.length) {
         results.setAttribute('data-state', 'empty');
         var li = document.createElement('li');
         li.className = 'search-panel__empty';
-        li.textContent = 'Nothing matches that yet.';
+        /* One script serves both languages, so this sentence comes from
+           the panel, where the Marathi build can translate it. */
+        li.textContent = panel.getAttribute('data-empty') ||
+                         'Nothing matches that yet.';
         results.appendChild(li);
         return;
       }
