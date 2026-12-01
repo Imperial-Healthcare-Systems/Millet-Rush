@@ -1,0 +1,6364 @@
+{
+  "_readme": [
+    "Marathi strings for the Guruswad Ocean / MilletRush site.",
+    "Fill the 'mr' value for every entry that is still empty, then run",
+    "build_mr.py to regenerate the Marathi pages. Leave the keys alone:",
+    "they are the exact English source text and are matched literally.",
+    "'pages' lists where each string appears, for context."
+  ],
+  "_status": {
+    "total": 744,
+    "translated": 744,
+    "untranslated": 0,
+    "untranslated_words": 0
+  },
+  "strings": {
+    "Not found — Guruswad Ocean": {
+      "mr": "सापडले नाही — Guruswad Ocean",
+      "pages": [
+        "404.html"
+      ]
+    },
+    "Skip to content": {
+      "mr": "मुख्य मजकुराकडे जा",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Home": {
+      "mr": "मुख्यपृष्ठ",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "About": {
+      "mr": "आमच्याविषयी",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Products": {
+      "mr": "उत्पादने",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Manufacturing": {
+      "mr": "प्रक्रिया व निर्मिती",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "CFC": {
+      "mr": "सुविधा केंद्र",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Import & Export": {
+      "mr": "आयात व निर्यात",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Our Brands": {
+      "mr": "आमचे ब्रँड",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Farmers & FPO": {
+      "mr": "शेतकरी नेटवर्क",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "EN": {
+      "mr": "EN",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ],
+      "keep": true,
+      "why": "not translatable"
+    },
+    "Enquire": {
+      "mr": "चौकशी",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Common Facility Centre": {
+      "mr": "सामायिक सुविधा केंद्र",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Investment & Partnership": {
+      "mr": "गुंतवणूक व भागीदारी",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "News & Updates": {
+      "mr": "बातम्या व घडामोडी",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Contact Us": {
+      "mr": "संपर्क",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Millets grown by our farmer network, crafted for tables across the world.": {
+      "mr": "आमच्या शेतकरी नेटवर्कने पिकवलेली श्रीअन्ने, जगभरातील ताटांसाठी घडवलेली.",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Shop MilletRush": {
+      "mr": "मिलेटरश खरेदी करा",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Export RFQ": {
+      "mr": "निर्यात कोटेशन",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "This field is still": {
+      "mr": "हे क्षेत्र अद्याप",
+      "pages": [
+        "404.html"
+      ]
+    },
+    "growing.": {
+      "mr": "वाढत आहे.",
+      "pages": [
+        "404.html"
+      ]
+    },
+    "The page you were looking for has moved or does not exist.": {
+      "mr": "आपण शोधत असलेले पान हलवले आहे किंवा अस्तित्वात नाही.",
+      "pages": [
+        "404.html"
+      ]
+    },
+    "Back home": {
+      "mr": "मुख्यपृष्ठावर परत",
+      "pages": [
+        "404.html"
+      ]
+    },
+    "A vertically integrated millet company connecting Maharashtra’s farmers to tables across the world — grown with care, processed with science, crafted into brands.": {
+      "mr": "महाराष्ट्रातील शेतकऱ्यांना जगभरातील ताटांशी जोडणारी एकात्मिक श्रीअन्न कंपनी — काळजीने पिकवलेले, विज्ञानाने प्रक्रिया केलेले, ब्रँडमध्ये घडवलेले.",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Email": {
+      "mr": "ईमेल",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Join": {
+      "mr": "सामील व्हा",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Company": {
+      "mr": "कंपनी",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "About Us": {
+      "mr": "आमच्याविषयी",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Farmers & FPO Network": {
+      "mr": "शेतकरी व उत्पादक कंपनी",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Business": {
+      "mr": "व्यवसाय",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Request a Quote": {
+      "mr": "कोटेशन मागवा",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Bulk Orders": {
+      "mr": "घाऊक ऑर्डर",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Reach us": {
+      "mr": "आमच्याशी संपर्क",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Registered office, Maharashtra, India": {
+      "mr": "नोंदणीकृत कार्यालय, महाराष्ट्र, भारत",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "+91 XXXXX XXXXX": {
+      "mr": "+91 XXXXX XXXXX",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ],
+      "keep": true,
+      "why": "not translatable"
+    },
+    "info@yourdomain.com": {
+      "mr": "info@yourdomain.com",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ],
+      "keep": true,
+      "why": "not translatable"
+    },
+    "WhatsApp Business": {
+      "mr": "व्हॉट्सॲप बिझनेस",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Guruswad Ocean": {
+      "mr": "Guruswad Ocean",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ],
+      "keep": true,
+      "why": "not translatable"
+    },
+    "© 2026 Guruswad Ocean Private Limited. All rights reserved.": {
+      "mr": "© 2026 Guruswad Ocean Private Limited. सर्व हक्क राखीव.",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Privacy Policy": {
+      "mr": "गोपनीयता धोरण",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Terms": {
+      "mr": "अटी",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Shipping & Returns": {
+      "mr": "शिपिंग व परतावा",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Built by Imperial": {
+      "mr": "Imperial द्वारे निर्मित",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Shop": {
+      "mr": "खरेदी",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "WhatsApp": {
+      "mr": "WhatsApp",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ],
+      "keep": true,
+      "why": "not translatable"
+    },
+    "Search this site": {
+      "mr": "या संकेतस्थळावर शोधा",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "MilletRush — Everyday Goodness of Millets": {
+      "mr": "MilletRush — श्रीअन्नांचा रोजचा सकसपणा",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "MilletRush": {
+      "mr": "MilletRush",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ],
+      "keep": true,
+      "why": "not translatable"
+    },
+    "Primary": {
+      "mr": "मुख्य",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Language": {
+      "mr": "भाषा",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Search": {
+      "mr": "शोधा",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Menu": {
+      "mr": "मेनू",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Full menu": {
+      "mr": "संपूर्ण मेनू",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Facebook": {
+      "mr": "Facebook",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ],
+      "keep": true,
+      "why": "not translatable"
+    },
+    "Instagram": {
+      "mr": "Instagram",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ],
+      "keep": true,
+      "why": "not translatable"
+    },
+    "Linkedin": {
+      "mr": "Linkedin",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ],
+      "keep": true,
+      "why": "not translatable"
+    },
+    "YouTube": {
+      "mr": "YouTube",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ],
+      "keep": true,
+      "why": "not translatable"
+    },
+    "Google Business Profile": {
+      "mr": "Google Business Profile",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Chat on WhatsApp": {
+      "mr": "व्हॉट्सॲपवर चॅट करा",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Quick actions": {
+      "mr": "त्वरित कृती",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Close search": {
+      "mr": "शोध बंद करा",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Your email for the Millet Journal": {
+      "mr": "मिलेट जर्नलसाठी आपला ईमेल",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "Search pages, products, markets…": {
+      "mr": "पाने, उत्पादने, बाजारपेठा शोधा…",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ]
+    },
+    "width=device-width, initial-scale=1": {
+      "mr": "width=device-width, initial-scale=1",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ],
+      "keep": true,
+      "why": "not translatable"
+    },
+    "Page not found.": {
+      "mr": "पान सापडले नाही.",
+      "pages": [
+        "404.html"
+      ]
+    },
+    "Guruswad Ocean Private Limited": {
+      "mr": "Guruswad Ocean Private Limited",
+      "pages": [
+        "404.html",
+        "about-us.html",
+        "brands-milletrush.html",
+        "brands.html",
+        "cfc-common-facility-centre.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "import-export.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "news.html",
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "shop.html",
+        "terms.html"
+      ],
+      "keep": true,
+      "why": "not translatable"
+    },
+    "About Us — Guruswad Ocean": {
+      "mr": "आमच्याविषयी — Guruswad Ocean",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "/ An ancient grain. A modern company.": {
+      "mr": "/ प्राचीन धान्य. आधुनिक कंपनी.",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "An ancient grain. A modern": {
+      "mr": "प्राचीन धान्य. आधुनिक",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "company": {
+      "mr": "कंपनी",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Four organisations working one chain — a farmer producer company, a farmer development association, a trading company and a food brand — built around millets from Maharashtra.": {
+      "mr": "एकाच साखळीवर काम करणाऱ्या चार संस्था — एक शेतकरी उत्पादक कंपनी, एक शेतकरी विकास असोसिएशन, एक व्यापार कंपनी आणि एक खाद्य ब्रँड — महाराष्ट्रातील श्रीअन्नांभोवती उभारलेल्या.",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Founder’s note": {
+      "mr": "संस्थापकांचे मनोगत",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "“Millets fed our grandparents. We want them to nourish the world again — and to make sure the farmers who grow them share in that future.”": {
+      "mr": "“श्रीअन्नांनी आमच्या आजोबा-पणजोबांना पोसले. ती पुन्हा जगाला पोषण देवोत अशी आमची इच्छा आहे — आणि ती पिकवणाऱ्या शेतकऱ्यांचाही त्या भविष्यात वाटा असावा.”",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Founder & Managing Director": {
+      "mr": "संस्थापक व व्यवस्थापकीय संचालक",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Guruswad Ocean Private Limited is the commercial arm of a group that begins in the field. The farmer producer company aggregates what its members grow; the association trains them, organises women’s self-help groups and will run the shared processing facility; this company takes the result to market. The structure is deliberate — it keeps the grower’s interest and the buyer’s interest inside one chain rather than on opposite sides of it.": {
+      "mr": "Guruswad Ocean Private Limited ही शेतापासून सुरू होणाऱ्या समूहाची व्यावसायिक शाखा आहे. शेतकरी उत्पादक कंपनी आपल्या सभासदांच्या शेतमालाचे एकत्रीकरण करते; असोसिएशन त्यांना प्रशिक्षण देते, महिला बचत गट संघटित करते आणि सामायिक प्रक्रिया सुविधा चालवेल; ही कंपनी त्याचे फळ बाजारपेठेपर्यंत नेते. ही रचना जाणीवपूर्वक आहे — ती शेतकऱ्याचे हित आणि खरेदीदाराचे हित एकमेकांच्या विरुद्ध बाजूंना न ठेवता एकाच साखळीत ठेवते.",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Company background, registration details and history to be supplied by the client and entered through the page editor.": {
+      "mr": "कंपनीची पार्श्वभूमी, नोंदणी तपशील व इतिहास क्लायंटकडून येणे बाकी; ते पान संपादकातून भरले जातील.",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Vision": {
+      "mr": "दृष्टी",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "To make millets a globally loved everyday food — grown sustainably, processed scientifically and shared fairly.": {
+      "mr": "श्रीअन्नांना जगभर आवडणारे रोजचे अन्न बनवणे — शाश्वत पद्धतीने पिकवलेले, वैज्ञानिक प्रक्रिया केलेले आणि न्याय्य पद्धतीने वाटलेले.",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Mission": {
+      "mr": "ध्येय",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "To connect farmers, science and markets through trusted brands, world-class processing and transparent trade.": {
+      "mr": "विश्वासार्ह ब्रँड, जागतिक दर्जाची प्रक्रिया आणि पारदर्शक व्यापाराद्वारे शेतकरी, विज्ञान आणि बाजारपेठा जोडणे.",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Our organisation": {
+      "mr": "आमची संस्थात्मक रचना",
+      "pages": [
+        "about-us.html",
+        "index.html"
+      ]
+    },
+    "Four organisations, one chain from field to shelf.": {
+      "mr": "चार संस्था, शेतापासून शेल्फपर्यंत एकच साखळी.",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "The work is held by separate bodies, each with its own mandate and its own accountability. Produce moves along the chain — and so does the value it earns.": {
+      "mr": "हे काम वेगवेगळ्या संस्थांकडे आहे, प्रत्येकीचे स्वतःचे कार्यक्षेत्र आणि स्वतःची जबाबदारी. शेतमाल साखळीवरून पुढे जातो — आणि त्यातून मिळणारे मूल्यही.",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Farmer Producer Company (FPO)": {
+      "mr": "शेतकरी उत्पादक कंपनी (FPO)",
+      "pages": [
+        "about-us.html",
+        "index.html"
+      ]
+    },
+    "CSC Sangli Jath MH Vishwabhumi Farmer Producer Company Ltd.": {
+      "mr": "CSC Sangli Jath MH Vishwabhumi Farmer Producer Company Ltd.",
+      "pages": [
+        "about-us.html",
+        "index.html"
+      ],
+      "keep": true,
+      "why": "not translatable"
+    },
+    "The producer-owned company at the base of the chain. It brings farmers into membership, aggregates what they grow, and is the body that deals with the growers directly.": {
+      "mr": "साखळीच्या पायाशी असलेली, उत्पादकांच्या मालकीची कंपनी. ती शेतकऱ्यांना सभासद करते, ते जे पिकवतात त्याचे एकत्रीकरण करते, आणि शेतकऱ्यांशी थेट व्यवहार करणारी तीच संस्था आहे.",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Farmer mobilisation": {
+      "mr": "शेतकऱ्यांची जोडणी",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Aggregation of agricultural produce": {
+      "mr": "शेतमालाचे एकत्रीकरण",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Coordination with producers": {
+      "mr": "उत्पादकांशी समन्वय",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Farmer development & CFC services": {
+      "mr": "शेतकरी विकास व सीएफसी सेवा",
+      "pages": [
+        "about-us.html",
+        "index.html"
+      ]
+    },
+    "Guruswad Agriculture and Food Association": {
+      "mr": "Guruswad Agriculture and Food Association",
+      "pages": [
+        "about-us.html",
+        "index.html"
+      ],
+      "keep": true,
+      "why": "not translatable"
+    },
+    "The development body. It trains, organises women’s self-help groups, promotes organic farming practice, and is the organisation through which the Common Facility Centre will offer its services.": {
+      "mr": "विकास संस्था. ती प्रशिक्षण देते, महिला बचत गट संघटित करते, सेंद्रिय शेती पद्धतीचा प्रसार करते, आणि याच संस्थेमार्फत सामायिक सुविधा केंद्र आपल्या सेवा देईल.",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Farmer development and training": {
+      "mr": "शेतकरी विकास व प्रशिक्षण",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Women’s self-help groups": {
+      "mr": "महिला बचत गट",
+      "pages": [
+        "about-us.html",
+        "cfc-common-facility-centre.html",
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Promotion of organic farming": {
+      "mr": "सेंद्रिय शेतीचा प्रसार",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Value addition": {
+      "mr": "मूल्यवर्धन",
+      "pages": [
+        "about-us.html",
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Common Facility Centre (CFC) services": {
+      "mr": "सामायिक सुविधा केंद्र (CFC) सेवा",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Private limited company": {
+      "mr": "प्रायव्हेट लिमिटेड कंपनी",
+      "pages": [
+        "about-us.html",
+        "index.html"
+      ]
+    },
+    "The commercial arm. It develops the business, holds and manages the brands, and carries the goods to market at home and abroad.": {
+      "mr": "व्यावसायिक शाखा. ती व्यवसाय विकसित करते, ब्रँड सांभाळते व व्यवस्थापित करते, आणि माल देशात व परदेशात बाजारपेठेपर्यंत नेते.",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Business development": {
+      "mr": "व्यवसाय विकास",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Brand management": {
+      "mr": "ब्रँड व्यवस्थापन",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Domestic and international trade": {
+      "mr": "देशांतर्गत व आंतरराष्ट्रीय व्यापार",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Import and export": {
+      "mr": "आयात व निर्यात",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Our brand": {
+      "mr": "आमचा ब्रँड",
+      "pages": [
+        "about-us.html",
+        "index.html"
+      ]
+    },
+    "The name the grain reaches a shelf under — millet-based and value-added food products, made from what the network grows.": {
+      "mr": "ज्या नावाने धान्य शेल्फपर्यंत पोहोचते — श्रीअन्न-आधारित व मूल्यवर्धित खाद्य उत्पादने, नेटवर्क जे पिकवते त्यापासून बनलेली.",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Millet-based food products": {
+      "mr": "श्रीअन्न-आधारित खाद्य उत्पादने",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Value-added food products": {
+      "mr": "मूल्यवर्धित खाद्य उत्पादने",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Expansion roadmap": {
+      "mr": "विस्ताराचा आराखडा",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Now. Next. Future.": {
+      "mr": "आता. पुढे. भविष्य.",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Now": {
+      "mr": "आता",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Build the core": {
+      "mr": "पाया भक्कम करणे",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "FPO sourcing, millet processing and the MilletRush brand in India.": {
+      "mr": "एफपीओमार्फत खरेदी, श्रीअन्न प्रक्रिया आणि भारतात MilletRush ब्रँड.",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Next": {
+      "mr": "पुढे",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Scale and export": {
+      "mr": "विस्तार व निर्यात",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "New product lines, wider distribution and first export markets.": {
+      "mr": "नव्या उत्पादन श्रेणी, व्यापक वितरण आणि पहिल्या निर्यात बाजारपेठा.",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Future": {
+      "mr": "भविष्य",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "A global millet house": {
+      "mr": "एक जागतिक श्रीअन्न समूह",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "A portfolio of brands and partnerships across international markets.": {
+      "mr": "आंतरराष्ट्रीय बाजारपेठांतील ब्रँड व भागीदाऱ्यांचा समूह.",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Leadership & management": {
+      "mr": "नेतृत्व व व्यवस्थापन",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "The people accountable for the grain.": {
+      "mr": "धान्यासाठी जबाबदार असलेली माणसे.",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "A working board, not a letterhead. Each name below owns a part of the chain — sourcing, processing, trade or governance — and answers for it.": {
+      "mr": "हे केवळ लेटरहेडवरचे नव्हे, प्रत्यक्ष काम करणारे मंडळ आहे. खालील प्रत्येक नाव साखळीचा एक भाग सांभाळते — खरेदी, प्रक्रिया, व्यापार किंवा प्रशासन — आणि त्याला जबाबदार असते.",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Name to be supplied": {
+      "mr": "नाव देणे बाकी",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Director — Operations & Processing": {
+      "mr": "संचालक — कामकाज व प्रक्रिया",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Head — International Trade": {
+      "mr": "प्रमुख — आंतरराष्ट्रीय व्यापार",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Head — Farmer & FPO Network": {
+      "mr": "प्रमुख — शेतकरी व एफपीओ नेटवर्क",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Names, portraits and biographies to be supplied by the client; each card is a CMS entry, so the board can be updated without a developer.": {
+      "mr": "नावे, छायाचित्रे व परिचय क्लायंटकडून येणे बाकी; प्रत्येक कार्ड ही CMS नोंद आहे, त्यामुळे संचालक मंडळ डेव्हलपरशिवाय अद्ययावत करता येते.",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Corporate objectives": {
+      "mr": "कॉर्पोरेट उद्दिष्टे",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "What we are building towards.": {
+      "mr": "आम्ही कशाकडे वाटचाल करत आहोत.",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Secure the farmer's income first": {
+      "mr": "आधी शेतकऱ्याचे उत्पन्न सुरक्षित करणे",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Buy directly through the Farmer Producer Company at fair, announced prices, and widen the network beyond its present 650 farmers without diluting what membership is worth.": {
+      "mr": "शेतकरी उत्पादक कंपनीमार्फत योग्य, जाहीर केलेल्या दरात थेट खरेदी करणे, आणि सभासदत्वाचे मूल्य कमी न करता सध्याच्या 650 शेतकऱ्यांपलीकडे नेटवर्क वाढवणे.",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Process millets to export grade": {
+      "mr": "श्रीअन्नांवर निर्यात दर्जाची प्रक्रिया",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Hold every batch to one standard — cleaning, grading, de-hulling, puffing — so a buyer in Pune and a buyer in Dubai receive the same product.": {
+      "mr": "प्रत्येक बॅच एकाच मानकावर ठेवणे — स्वच्छता, प्रतवारी, टरफल काढणे, पफिंग — जेणेकरून पुण्यातील आणि दुबईतील खरेदीदाराला तेच उत्पादन मिळेल.",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Build brands, not commodities": {
+      "mr": "कमॉडिटी नव्हे, ब्रँड घडवणे",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Carry millets to the shelf under names people choose on purpose, beginning with MilletRush and extending to further brands on the same platform.": {
+      "mr": "लोक जाणूनबुजून निवडतील अशा नावांनी श्रीअन्ने शेल्फपर्यंत नेणे — सुरुवात MilletRush पासून, पुढे त्याच व्यासपीठावर आणखी ब्रँड.",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Trade on documentation, not promises": {
+      "mr": "आश्वासनांवर नव्हे, कागदपत्रांवर व्यापार",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Meet international buyers with specifications, certifications and lead times ready, so an enquiry can become a shipment without a round of questions first.": {
+      "mr": "आंतरराष्ट्रीय खरेदीदारांना तपशील, प्रमाणपत्रे व पुरवठा कालावधी तयार ठेवून भेटणे — जेणेकरून चौकशीचे खेपेत रूपांतर होण्यापूर्वी प्रश्नांची फेरी लागू नये.",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "Invest & Partner": {
+      "mr": "गुंतवणूक व भागीदारी",
+      "pages": [
+        "about-us.html",
+        "brands-milletrush.html",
+        "farmers-fpo-network.html",
+        "index.html",
+        "manufacturing.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shop.html"
+      ]
+    },
+    "The future grows in millets.": {
+      "mr": "भविष्य श्रीअन्नात उगवते.",
+      "pages": [
+        "about-us.html",
+        "brands-milletrush.html",
+        "farmers-fpo-network.html",
+        "index.html",
+        "manufacturing.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shop.html"
+      ]
+    },
+    "We welcome investors, distributors, co-manufacturers and technology partners who share our ambition for a fast-growing global category.": {
+      "mr": "वेगाने वाढणाऱ्या जागतिक क्षेत्रातील आमची महत्त्वाकांक्षा वाटून घेणाऱ्या गुंतवणूकदार, वितरक, सह-उत्पादक आणि तंत्रज्ञान भागीदारांचे आम्ही स्वागत करतो.",
+      "pages": [
+        "about-us.html",
+        "brands-milletrush.html",
+        "farmers-fpo-network.html",
+        "index.html",
+        "manufacturing.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shop.html"
+      ]
+    },
+    "Investor enquiry": {
+      "mr": "गुंतवणूकदार चौकशी",
+      "pages": [
+        "about-us.html",
+        "brands-milletrush.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shop.html"
+      ]
+    },
+    "Business partnership": {
+      "mr": "व्यावसायिक भागीदारी",
+      "pages": [
+        "about-us.html",
+        "brands-milletrush.html",
+        "contact-us.html",
+        "farmers-fpo-network.html",
+        "index.html",
+        "investment-partnership.html",
+        "manufacturing.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shop.html"
+      ]
+    },
+    "Bulk order": {
+      "mr": "घाऊक ऑर्डर",
+      "pages": [
+        "about-us.html",
+        "brands-milletrush.html",
+        "farmers-fpo-network.html",
+        "index.html",
+        "manufacturing.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shop.html"
+      ]
+    },
+    "WhatsApp us": {
+      "mr": "व्हॉट्सॲप करा",
+      "pages": [
+        "about-us.html",
+        "brands-milletrush.html",
+        "farmers-fpo-network.html",
+        "index.html",
+        "manufacturing.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shop.html"
+      ]
+    },
+    "Our vision, mission, leadership and corporate objectives — and where Guruswad Ocean is heading next.": {
+      "mr": "आमचे ध्येय, उद्दिष्ट, नेतृत्व व कॉर्पोरेट उद्दिष्टे — आणि Guruswad Ocean ची पुढील वाटचाल.",
+      "pages": [
+        "about-us.html"
+      ]
+    },
+    "MilletRush — Guruswad Ocean": {
+      "mr": "MilletRush — Guruswad Ocean",
+      "pages": [
+        "brands-milletrush.html",
+        "brands.html",
+        "shop.html"
+      ]
+    },
+    "A Guruswad Ocean brand": {
+      "mr": "Guruswad Ocean चा ब्रँड",
+      "pages": [
+        "brands-milletrush.html",
+        "shop.html"
+      ]
+    },
+    "Everyday Goodness of Millets": {
+      "mr": "श्रीअन्नांचा रोजचा सकसपणा",
+      "pages": [
+        "brands-milletrush.html",
+        "brands.html",
+        "shop.html"
+      ]
+    },
+    "Sorghum puffs and millet snacks, made from grain our own farmer network grows.": {
+      "mr": "आमच्याच शेतकरी नेटवर्कने पिकवलेल्या धान्यापासून बनवलेले ज्वारी पफ्स व श्रीअन्न स्नॅक्स.",
+      "pages": [
+        "brands-milletrush.html",
+        "shop.html"
+      ]
+    },
+    "Shop the range": {
+      "mr": "उत्पादने खरेदी करा",
+      "pages": [
+        "brands-milletrush.html",
+        "shop.html"
+      ]
+    },
+    "Bulk & trade": {
+      "mr": "घाऊक व व्यापार",
+      "pages": [
+        "brands-milletrush.html",
+        "shop.html"
+      ]
+    },
+    "The brand": {
+      "mr": "ब्रँड",
+      "pages": [
+        "brands-milletrush.html",
+        "shop.html"
+      ]
+    },
+    "A millet-based food brand focused on sorghum puffs and other millet snacks —": {
+      "mr": "ज्वारी पफ्स व इतर श्रीअन्न स्नॅक्सवर केंद्रित श्रीअन्न-आधारित खाद्य ब्रँड —",
+      "pages": [
+        "brands-milletrush.html",
+        "shop.html"
+      ]
+    },
+    "everyday goodness, crafted with care": {
+      "mr": "रोजचा सकसपणा, काळजीने घडवलेला",
+      "pages": [
+        "brands-milletrush.html",
+        "shop.html"
+      ]
+    },
+    "MilletRush by Guruswad Ocean": {
+      "mr": "MilletRush — Guruswad Ocean कडून",
+      "pages": [
+        "brands-milletrush.html",
+        "shop.html"
+      ]
+    },
+    "The range": {
+      "mr": "श्रेणी",
+      "pages": [
+        "brands-milletrush.html",
+        "shop.html"
+      ]
+    },
+    "Made to be reached for, every day.": {
+      "mr": "रोज हात पोहोचावा असे घडवलेले.",
+      "pages": [
+        "brands-milletrush.html",
+        "shop.html"
+      ]
+    },
+    "Everything shown here is available now.": {
+      "mr": "येथे दाखवलेले सर्व काही आता उपलब्ध आहे.",
+      "pages": [
+        "brands-milletrush.html",
+        "shop.html"
+      ]
+    },
+    "Products still in development are not listed, and will appear only once they are in production — so the range on this page is the range you can actually order against.": {
+      "mr": "विकासाधीन उत्पादने येथे दाखवलेली नाहीत; ती उत्पादनात आल्यावरच दिसतील — त्यामुळे या पानावरील श्रेणी हीच आपण प्रत्यक्ष मागवू शकता ती श्रेणी आहे.",
+      "pages": [
+        "brands-milletrush.html",
+        "shop.html"
+      ]
+    },
+    "Pack sizes, ingredients and specifications are on each product’s own page. Prices are quoted against an enquiry rather than listed, because pack size, destination and volume decide them.": {
+      "mr": "पॅक आकार, घटक व तपशील प्रत्येक उत्पादनाच्या स्वतःच्या पानावर आहेत. दर यादीत न देता चौकशीनुसार दिले जातात, कारण ते पॅक आकार, गंतव्यस्थान व प्रमाणावर ठरतात.",
+      "pages": [
+        "brands-milletrush.html",
+        "shop.html"
+      ]
+    },
+    "Shop now": {
+      "mr": "आता खरेदी करा",
+      "pages": [
+        "brands-milletrush.html",
+        "index.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shop.html"
+      ]
+    },
+    "Sorghum Puffs — Classic Salted": {
+      "mr": "ज्वारी पफ्स — क्लासिक सॉल्टेड",
+      "pages": [
+        "brands-milletrush.html",
+        "index.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shop.html"
+      ]
+    },
+    "Jowar · Puffed snack": {
+      "mr": "ज्वारी · पफ स्नॅक",
+      "pages": [
+        "brands-milletrush.html",
+        "index.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shop.html"
+      ]
+    },
+    "Sorghum Puffs — Peri-Peri": {
+      "mr": "ज्वारी पफ्स — पेरी-पेरी",
+      "pages": [
+        "brands-milletrush.html",
+        "index.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shop.html"
+      ]
+    },
+    "Sorghum Puffs — Desi Masala": {
+      "mr": "ज्वारी पफ्स — देसी मसाला",
+      "pages": [
+        "brands-milletrush.html",
+        "index.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shop.html"
+      ]
+    },
+    "Pearl Millet Flour": {
+      "mr": "बाजरी पीठ",
+      "pages": [
+        "brands-milletrush.html",
+        "index.html",
+        "product-bajra-flour.html",
+        "shop.html"
+      ]
+    },
+    "Bajra · Stone-ground": {
+      "mr": "बाजरी · जात्यावर दळलेले",
+      "pages": [
+        "brands-milletrush.html",
+        "index.html",
+        "product-bajra-flour.html",
+        "shop.html"
+      ]
+    },
+    "MilletRush — everyday goodness of millets. Sorghum puffs and millet snacks from our own farmer network.": {
+      "mr": "MilletRush — श्रीअन्नांचा रोजचा सकसपणा. आमच्याच शेतकरी नेटवर्कमधील ज्वारी पफ्स व श्रीअन्न स्नॅक्स.",
+      "pages": [
+        "brands-milletrush.html"
+      ]
+    },
+    "/ A house of millet brands.": {
+      "mr": "/ श्रीअन्न ब्रँडचे घर.",
+      "pages": [
+        "brands.html"
+      ]
+    },
+    "A house of millet": {
+      "mr": "श्रीअन्न ब्रँडचे",
+      "pages": [
+        "brands.html"
+      ]
+    },
+    "brands": {
+      "mr": "ब्रँड",
+      "pages": [
+        "brands.html"
+      ]
+    },
+    "Each brand carries the same promise — honest grain, crafted well — in its own voice.": {
+      "mr": "प्रत्येक ब्रँड तेच वचन आपल्या स्वरात सांगतो — प्रामाणिक धान्य, उत्तम घडवलेले.",
+      "pages": [
+        "brands.html"
+      ]
+    },
+    "A millet-based food brand focused on sorghum puffs and other millet snacks — everyday goodness, crafted with care.": {
+      "mr": "ज्वारी पफ्स व इतर श्रीअन्न स्नॅक्सवर केंद्रित श्रीअन्न-आधारित खाद्य ब्रँड — रोजचा सकसपणा, काळजीने घडवलेला.",
+      "pages": [
+        "brands.html"
+      ]
+    },
+    "Enter the brand world": {
+      "mr": "ब्रँडच्या विश्वात प्रवेश करा",
+      "pages": [
+        "brands.html"
+      ]
+    },
+    "More brands are on the way.": {
+      "mr": "आणखी ब्रँड लवकरच येत आहेत.",
+      "pages": [
+        "brands.html"
+      ]
+    },
+    "The brands within the Guruswad Ocean house, beginning with MilletRush.": {
+      "mr": "Guruswad Ocean समूहातील ब्रँड — सुरुवात MilletRush पासून.",
+      "pages": [
+        "brands.html"
+      ]
+    },
+    "Common Facility Centre (CFC) — Guruswad Ocean": {
+      "mr": "सामायिक सुविधा केंद्र (CFC) — Guruswad Ocean",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "/ Common Facility Centre": {
+      "mr": "/ सामायिक सुविधा केंद्र",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Shared infrastructure, not a private": {
+      "mr": "सामायिक पायाभूत सुविधा, खासगी नव्हे",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "factory": {
+      "mr": "कारखाना",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "A common processing facility planned for farmers, producer companies, women’s self-help groups and small food entrepreneurs — so that a small producer can reach a market without building a plant first.": {
+      "mr": "शेतकरी, उत्पादक कंपन्या, महिला बचत गट आणि छोट्या अन्न उद्योजकांसाठी नियोजित सामायिक प्रक्रिया सुविधा — जेणेकरून छोट्या उत्पादकाला आधी कारखाना उभारल्याशिवाय बाजारपेठेपर्यंत पोहोचता येईल.",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Planned project": {
+      "mr": "नियोजित प्रकल्प",
+      "pages": [
+        "cfc-common-facility-centre.html",
+        "index.html",
+        "manufacturing.html"
+      ]
+    },
+    "One facility, used by everyone who needs it.": {
+      "mr": "एकच सुविधा, जिची गरज असेल त्या सर्वांसाठी.",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Most small millet producers lose their margin in the same place. They can grow the grain, but they cannot clean, grade, mill or pack it to the standard a buyer expects. Building a line of your own for a few tonnes a season makes no sense. Sharing one does.": {
+      "mr": "बहुतेक छोटे श्रीअन्न उत्पादक आपला नफा एकाच ठिकाणी गमावतात. ते धान्य पिकवू शकतात, पण खरेदीदाराला अपेक्षित मानकापर्यंत ते स्वच्छ करू, प्रतवारी करू, दळू किंवा पॅक करू शकत नाहीत. हंगामात काही टनांसाठी स्वतःची लाइन उभारण्यात अर्थ नाही. सामायिक लाइन वापरण्यात आहे.",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "The Common Facility Centre is planned as that shared line — held through Guruswad Agriculture and Food Association, and open to producers beyond our own network. The same equipment that makes a MilletRush product is intended to make someone else’s.": {
+      "mr": "सामायिक सुविधा केंद्र हीच ती सामायिक लाइन म्हणून नियोजित आहे — Guruswad Agriculture and Food Association मार्फत सांभाळली जाणारी, आणि आमच्या नेटवर्कबाहेरील उत्पादकांसाठीही खुली. जी यंत्रसामग्री MilletRush चे उत्पादन बनवते, तीच दुसऱ्याचेही बनवावी हा हेतू आहे.",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "This is a planned project.": {
+      "mr": "हा एक नियोजित प्रकल्प आहे.",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Nothing on this page describes a facility in operation, and none of the services listed is being offered yet. The page will be updated service by service as each line is commissioned, so that what it claims and what exists stay the same thing.": {
+      "mr": "या पानावरील काहीही सुरू असलेल्या सुविधेचे वर्णन करत नाही, आणि नमूद केलेली एकही सेवा अद्याप दिली जात नाही. प्रत्येक लाइन कार्यान्वित होईल तसे हे पान सेवानिहाय अद्ययावत केले जाईल, जेणेकरून ते जे सांगते आणि जे प्रत्यक्षात आहे, ते एकच राहील.",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Planned site of the Common Facility Centre, Maharashtra": {
+      "mr": "सामायिक सुविधा केंद्राची नियोजित जागा, महाराष्ट्र",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Who it is for": {
+      "mr": "हे कोणासाठी आहे",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Four kinds of producer, one shared line.": {
+      "mr": "चार प्रकारचे उत्पादक, एकच सामायिक लाइन.",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "The facility is not being built for one company’s production run. It is being built as infrastructure — and infrastructure is judged by who else can use it.": {
+      "mr": "ही सुविधा एका कंपनीच्या उत्पादनासाठी उभारली जात नाही. ती पायाभूत सुविधा म्हणून उभारली जात आहे — आणि पायाभूत सुविधेचे मोजमाप ती आणखी कोण वापरू शकते यावरून होते.",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Farmers": {
+      "mr": "शेतकरी",
+      "pages": [
+        "cfc-common-facility-centre.html",
+        "index.html"
+      ]
+    },
+    "Members of the producer network, and growers outside it who need cleaning or milling done properly rather than roughly.": {
+      "mr": "उत्पादक नेटवर्कचे सभासद, तसेच बाहेरचे असे शेतकरी ज्यांना स्वच्छता किंवा दळण ओबडधोबड नव्हे तर नीट करून हवे आहे.",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Farmer Producer Organisations": {
+      "mr": "शेतकरी उत्पादक संस्था",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Other FPOs with produce to aggregate and no processing line of their own.": {
+      "mr": "एकत्रीकरणासाठी शेतमाल असलेल्या, पण स्वतःची प्रक्रिया लाइन नसलेल्या इतर एफपीओ.",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Groups taking on cleaning, grading, value addition and packing as paid work.": {
+      "mr": "स्वच्छता, प्रतवारी, मूल्यवर्धन व पॅकिंग हे काम मोबदल्यावर करणारे गट.",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Small entrepreneurs": {
+      "mr": "लघु उद्योजक",
+      "pages": [
+        "cfc-common-facility-centre.html",
+        "farmers-fpo-network.html",
+        "index.html"
+      ]
+    },
+    "Small-scale food processors who need plant capacity, not a plant — and a product they can sell under their own name.": {
+      "mr": "ज्यांना कारखाना नव्हे तर कारखान्याची क्षमता हवी आहे असे छोटे अन्नप्रक्रिया उद्योजक — आणि स्वतःच्या नावाने विकता येईल असे उत्पादन.",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Services planned": {
+      "mr": "नियोजित सेवा",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "From a sack of raw grain to a sealed, tested pack.": {
+      "mr": "कच्च्या धान्याच्या पोत्यापासून सीलबंद, तपासलेल्या पॅकपर्यंत.",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Six services, each one a step a small producer currently has to skip, outsource at a loss, or do badly.": {
+      "mr": "सहा सेवा — प्रत्येक असा टप्पा जो छोटा उत्पादक सध्या टाळतो, तोट्यात बाहेरून करून घेतो किंवा निकृष्टपणे करतो.",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Grain cleaning and grading": {
+      "mr": "धान्य स्वच्छता व प्रतवारी",
+      "pages": [
+        "cfc-common-facility-centre.html",
+        "index.html"
+      ]
+    },
+    "De-stoning, cleaning and grading by size and quality — the step that decides whether a lot can be sold at all.": {
+      "mr": "दगड काढणे, स्वच्छता आणि आकार व गुणवत्तेनुसार प्रतवारी — हाच टप्पा ठरवतो की माल विकला जाऊ शकतो की नाही.",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Millet processing": {
+      "mr": "मिलेट प्रक्रिया",
+      "pages": [
+        "cfc-common-facility-centre.html",
+        "index.html"
+      ]
+    },
+    "De-hulling and milling for sorghum, pearl millet and the other millets the network grows.": {
+      "mr": "नेटवर्क पिकवत असलेल्या ज्वारी, बाजरी व इतर श्रीअन्नांसाठी टरफल काढणे व दळण.",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Jowar puffs and other value-added products": {
+      "mr": "ज्वारीचे पफ्स व इतर मूल्यवर्धित उत्पादने",
+      "pages": [
+        "cfc-common-facility-centre.html",
+        "index.html"
+      ]
+    },
+    "Puffing and the value-added lines that turn a grain worth a commodity price into a product worth a shelf price.": {
+      "mr": "पफिंग आणि मूल्यवर्धित लाइन — ज्या कमॉडिटी दराच्या धान्याचे शेल्फ दराच्या उत्पादनात रूपांतर करतात.",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Flour, rava and instant mixes": {
+      "mr": "पीठ, रवा व इन्स्टंट मिक्स",
+      "pages": [
+        "cfc-common-facility-centre.html",
+        "index.html"
+      ]
+    },
+    "Milling and blending into flour, rava and instant mixes, in pack formats a small producer can actually sell.": {
+      "mr": "पीठ, रवा व इन्स्टंट मिक्समध्ये दळण व मिश्रण — छोटा उत्पादक प्रत्यक्ष विकू शकेल अशा पॅक स्वरूपांत.",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Packaging and quality testing": {
+      "mr": "पॅकेजिंग व गुणवत्ता तपासणी",
+      "pages": [
+        "cfc-common-facility-centre.html",
+        "index.html"
+      ]
+    },
+    "Packing to retail and bulk formats, with testing against the standard the buyer is going to ask about.": {
+      "mr": "किरकोळ व घाऊक स्वरूपांत पॅकिंग, आणि खरेदीदार जे मानक विचारणार त्यानुसार तपासणी.",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Product development and processing training": {
+      "mr": "उत्पादन विकास व प्रक्रिया प्रशिक्षण",
+      "pages": [
+        "cfc-common-facility-centre.html",
+        "index.html"
+      ]
+    },
+    "Developing new formats, and training the people who will make them — so the skill stays in the village after the batch has left it.": {
+      "mr": "नवी रूपे विकसित करणे आणि ती बनवणाऱ्या माणसांना प्रशिक्षण देणे — जेणेकरून बॅच गावातून गेल्यावरही कौशल्य गावातच राहील.",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Equipment specifications, installed capacity, tariffs and the commissioning timetable are to be confirmed by the client before publication. The six services above are the scope as the client set it out; the numbers behind them are not yet ours to publish.": {
+      "mr": "यंत्रसामग्रीचे तपशील, स्थापित क्षमता, दर आणि कार्यान्वयनाचे वेळापत्रक प्रसिद्धीपूर्वी क्लायंटकडून निश्चित होणे बाकी. वरील सहा सेवा म्हणजे क्लायंटने मांडलेली व्याप्ती; त्यामागील आकडे अद्याप प्रसिद्ध करणे आमच्या हातात नाही.",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Why shared": {
+      "mr": "सामायिक का",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Processing is where a farmer’s margin is usually lost.": {
+      "mr": "शेतकऱ्याचा नफा बहुधा प्रक्रियेच्या टप्प्यावरच हरवतो.",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "A grower who sells raw grain takes the commodity price. A grower who sells cleaned, graded, milled and packed grain takes considerably more. The difference is not the crop — it is access to a machine.": {
+      "mr": "कच्चे धान्य विकणाऱ्या शेतकऱ्याला कमॉडिटीचा दर मिळतो. स्वच्छ, प्रतवारी केलेले, दळलेले व पॅक केलेले धान्य विकणाऱ्याला बराच अधिक दर मिळतो. फरक पिकात नाही — यंत्रापर्यंतच्या पोहोचेत आहे.",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Capacity a small producer could not justify alone": {
+      "mr": "एकट्या छोट्या उत्पादकाला परवडणार नाही एवढी क्षमता",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "One quality standard, whoever the batch belongs to": {
+      "mr": "बॅच कोणाचीही असो, गुणवत्तेचे एकच मानक",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Training that stays with the people, not the plant": {
+      "mr": "प्रशिक्षण, जे यंत्रांकडे नव्हे तर माणसांकडे राहते",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Women’s self-help groups paid for processing work, not only for labour": {
+      "mr": "महिला बचत गटांना केवळ मजुरीसाठी नव्हे, प्रक्रियेच्या कामासाठी मोबदला",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "A route to market for producers who are not our members": {
+      "mr": "आमचे सभासद नसलेल्या उत्पादकांसाठीही बाजारपेठेचा मार्ग",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Register your interest": {
+      "mr": "आपली नोंद करा",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "If you would use it, tell us now.": {
+      "mr": "आपण ती वापरणार असाल, तर आताच कळवा.",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Commissioning priorities are being set around real demand. If you are a farmer, an FPO, a self-help group or a small processor who would use the facility, say what you need and in what volume — it affects what gets installed first.": {
+      "mr": "कार्यान्वयनाचे प्राधान्यक्रम प्रत्यक्ष मागणीनुसार ठरवले जात आहेत. आपण शेतकरी, एफपीओ, बचत गट किंवा ही सुविधा वापरणारे छोटे प्रक्रिया उद्योजक असाल, तर आपल्याला काय आणि किती प्रमाणात हवे ते सांगा — त्यावर आधी काय बसवले जाईल हे ठरते.",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "CFC enquiry": {
+      "mr": "सुविधा केंद्र चौकशी",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Farmers & FPO network": {
+      "mr": "शेतकरी व एफपीओ नेटवर्क",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Our own processing": {
+      "mr": "आमची स्वतःची प्रक्रिया",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "The processing building planned to house the Common Facility Centre": {
+      "mr": "सामायिक सुविधा केंद्रासाठी नियोजित प्रक्रिया इमारत",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "A planned common processing facility for farmers, producer companies, women's self-help groups and small food entrepreneurs in Maharashtra.": {
+      "mr": "महाराष्ट्रातील शेतकरी, उत्पादक कंपन्या, महिला बचत गट आणि छोट्या अन्न उद्योजकांसाठी नियोजित सामायिक प्रक्रिया सुविधा.",
+      "pages": [
+        "cfc-common-facility-centre.html"
+      ]
+    },
+    "Common Facility Centre (CFC)": {
+      "mr": "सामायिक सुविधा केंद्र (CFC)",
+      "pages": [
+        "cfc-common-facility-centre.html",
+        "contact-us.html"
+      ]
+    },
+    "Contact Us — Guruswad Ocean": {
+      "mr": "संपर्क — Guruswad Ocean",
+      "pages": [
+        "contact-us.html"
+      ]
+    },
+    "/ Let’s talk.": {
+      "mr": "/ चला बोलूया.",
+      "pages": [
+        "contact-us.html"
+      ]
+    },
+    "Let’s": {
+      "mr": "चला",
+      "pages": [
+        "contact-us.html"
+      ]
+    },
+    "talk": {
+      "mr": "बोलूया",
+      "pages": [
+        "contact-us.html"
+      ]
+    },
+    "Shopping, sourcing, exporting, investing or partnering — one place for every conversation.": {
+      "mr": "खरेदी, पुरवठा, निर्यात, गुंतवणूक किंवा भागीदारी — प्रत्येक संवादासाठी एकच ठिकाण.",
+      "pages": [
+        "contact-us.html"
+      ]
+    },
+    "Call": {
+      "mr": "कॉल करा",
+      "pages": [
+        "contact-us.html"
+      ]
+    },
+    "Visit": {
+      "mr": "भेट द्या",
+      "pages": [
+        "contact-us.html"
+      ]
+    },
+    "Enquiry Hub": {
+      "mr": "चौकशी केंद्र",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "How can we help?": {
+      "mr": "आम्ही कशी मदत करू शकतो?",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Choose what you need. Every enquiry reaches the right team and we reply within one working day.": {
+      "mr": "आपल्याला काय हवे ते निवडा. प्रत्येक चौकशी योग्य टीमपर्यंत पोहोचते आणि आम्ही एका कामकाजाच्या दिवसात उत्तर देतो.",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "General enquiry": {
+      "mr": "सामान्य चौकशी",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Product enquiry": {
+      "mr": "उत्पादन चौकशी",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Export / Request for Quotation": {
+      "mr": "निर्यात / कोटेशन विनंती",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Bulk order (India)": {
+      "mr": "घाऊक ऑर्डर (भारत)",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Import enquiry": {
+      "mr": "आयात चौकशी",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Website": {
+      "mr": "संकेतस्थळ",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Full name *": {
+      "mr": "पूर्ण नाव *",
+      "pages": [
+        "contact-us.html",
+        "import-export.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Company / organisation": {
+      "mr": "कंपनी / संस्था",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Email *": {
+      "mr": "ईमेल *",
+      "pages": [
+        "contact-us.html",
+        "import-export.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Phone / WhatsApp": {
+      "mr": "फोन / व्हॉट्सॲप",
+      "pages": [
+        "contact-us.html",
+        "import-export.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Country": {
+      "mr": "देश",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "City": {
+      "mr": "शहर",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Product(s) of interest": {
+      "mr": "हवी असलेली उत्पादने",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Quantity (kg / tonnes / containers)": {
+      "mr": "प्रमाण (किलो / टन / कंटेनर)",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Select": {
+      "mr": "निवडा",
+      "pages": [
+        "contact-us.html",
+        "import-export.html",
+        "investment-partnership.html"
+      ]
+    },
+    "EXW": {
+      "mr": "EXW",
+      "pages": [
+        "contact-us.html",
+        "import-export.html",
+        "investment-partnership.html"
+      ],
+      "keep": true,
+      "why": "not translatable"
+    },
+    "FOB": {
+      "mr": "FOB",
+      "pages": [
+        "contact-us.html",
+        "import-export.html",
+        "investment-partnership.html"
+      ],
+      "keep": true,
+      "why": "not translatable"
+    },
+    "CIF": {
+      "mr": "CIF",
+      "pages": [
+        "contact-us.html",
+        "import-export.html",
+        "investment-partnership.html"
+      ],
+      "keep": true,
+      "why": "not translatable"
+    },
+    "CFR": {
+      "mr": "CFR",
+      "pages": [
+        "contact-us.html",
+        "import-export.html",
+        "investment-partnership.html"
+      ],
+      "keep": true,
+      "why": "not translatable"
+    },
+    "DAP": {
+      "mr": "DAP",
+      "pages": [
+        "contact-us.html",
+        "import-export.html",
+        "investment-partnership.html"
+      ],
+      "keep": true,
+      "why": "not translatable"
+    },
+    "Not sure": {
+      "mr": "निश्चित नाही",
+      "pages": [
+        "contact-us.html",
+        "import-export.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Preferred Incoterm": {
+      "mr": "पसंतीचा इन्कोटर्म",
+      "pages": [
+        "contact-us.html",
+        "import-export.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Destination port": {
+      "mr": "गंतव्य बंदर",
+      "pages": [
+        "contact-us.html",
+        "import-export.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Strategic investment": {
+      "mr": "धोरणात्मक गुंतवणूक",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Equity partnership": {
+      "mr": "समभाग भागीदारी",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Project / facility funding": {
+      "mr": "प्रकल्प / सुविधा निधी",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Other": {
+      "mr": "इतर",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Area of interest": {
+      "mr": "स्वारस्याचे क्षेत्र",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Individual investor": {
+      "mr": "वैयक्तिक गुंतवणूकदार",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Fund / institution": {
+      "mr": "फंड / संस्था",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Corporate": {
+      "mr": "कॉर्पोरेट",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Distributor / retailer": {
+      "mr": "वितरक / किरकोळ विक्रेता",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Government / NGO": {
+      "mr": "शासकीय / स्वयंसेवी संस्था",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Organisation type": {
+      "mr": "संस्थेचा प्रकार",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Distribution": {
+      "mr": "वितरण",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Co-manufacturing": {
+      "mr": "सह-उत्पादन",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Private label": {
+      "mr": "प्रायव्हेट लेबल",
+      "pages": [
+        "contact-us.html",
+        "import-export.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Technology": {
+      "mr": "तंत्रज्ञान",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Retail / modern trade": {
+      "mr": "किरकोळ / मॉडर्न ट्रेड",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Export partnership": {
+      "mr": "निर्यात भागीदारी",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Partnership model": {
+      "mr": "भागीदारी प्रकार",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Your message": {
+      "mr": "आपला संदेश",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "I agree that Guruswad Ocean may contact me about this enquiry and store my details as described in the": {
+      "mr": "या चौकशीबाबत Guruswad Ocean ने माझ्याशी संपर्क साधावा आणि माझी माहिती येथे वर्णन केल्याप्रमाणे साठवावी, याला माझी संमती आहे —",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "privacy policy": {
+      "mr": "गोपनीयता धोरण",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Send enquiry": {
+      "mr": "चौकशी पाठवा",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Enquiry type": {
+      "mr": "चौकशीचा प्रकार",
+      "pages": [
+        "contact-us.html",
+        "investment-partnership.html"
+      ]
+    },
+    "Seven enquiry routes — general, product, export, bulk, import, investor and partnership — plus WhatsApp Business.": {
+      "mr": "चौकशीचे सात मार्ग — सर्वसाधारण, उत्पादन, निर्यात, घाऊक, आयात, गुंतवणूकदार आणि भागीदारी — शिवाय WhatsApp Business.",
+      "pages": [
+        "contact-us.html"
+      ]
+    },
+    "Farmers & FPO Network — Guruswad Ocean": {
+      "mr": "शेतकरी व एफपीओ नेटवर्क — Guruswad Ocean",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "/ Growth that is shared at the root.": {
+      "mr": "/ मुळाशी वाटली जाणारी वाढ.",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Growth that is shared at the": {
+      "mr": "वाढ, जी वाटली जाते",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "root": {
+      "mr": "मुळाशी",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "CSC Sangli Jath MH Vishwabhumi Farmer Producer Company Ltd. brings smallholder farmers into membership and aggregates what they grow. Guruswad Agriculture and Food Association trains them, organises women’s self-help groups and promotes organic practice. Together they are the base of the chain.": {
+      "mr": "CSC Sangli Jath MH Vishwabhumi Farmer Producer Company Ltd. अल्पभूधारक शेतकऱ्यांना सभासद करते आणि ते जे पिकवतात त्याचे एकत्रीकरण करते. Guruswad Agriculture and Food Association त्यांना प्रशिक्षण देते, महिला बचत गट संघटित करते आणि सेंद्रिय पद्धतीचा प्रसार करते. या दोघी मिळून साखळीचा पाया आहेत.",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Farmers in our network": {
+      "mr": "आमच्या नेटवर्कमधील शेतकरी",
+      "pages": [
+        "farmers-fpo-network.html",
+        "index.html"
+      ]
+    },
+    "Women Self-Help Groups": {
+      "mr": "महिला बचत गट",
+      "pages": [
+        "farmers-fpo-network.html",
+        "index.html"
+      ]
+    },
+    "Farmer Producer Company": {
+      "mr": "शेतकरी उत्पादक कंपनी",
+      "pages": [
+        "farmers-fpo-network.html",
+        "index.html"
+      ]
+    },
+    "CSC Sangli Jath MH Vishwabhumi FPC Ltd.": {
+      "mr": "CSC Sangli Jath MH Vishwabhumi FPC Ltd.",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "The network stands at": {
+      "mr": "नेटवर्कमध्ये सध्या आहेत",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "650 farmers": {
+      "mr": "650 शेतकरी",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    ", as confirmed by the client. The self-help group and entrepreneur counts beside it are carried over from the original brief and are awaiting written confirmation — they will be corrected or removed before launch rather than left to stand on assumption.": {
+      "mr": ", क्लायंटने निश्चित केल्याप्रमाणे. शेजारील बचत गट व उद्योजकांचे आकडे मूळ ब्रीफमधून आलेले असून लेखी निश्चितीच्या प्रतीक्षेत आहेत — ते गृहीतकावर न ठेवता प्रक्षेपणापूर्वी दुरुस्त केले जातील किंवा काढून टाकले जातील.",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Women’s empowerment & rural employment": {
+      "mr": "महिला सक्षमीकरण व ग्रामीण रोजगार",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Paid work, in the village, for the women who do it.": {
+      "mr": "गावातच, ते काम करणाऱ्या महिलांना मोबदला देणारे काम.",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Processing is where a crop gains most of its value, and processing is work. Keeping that work in the district — and routing it through women’s self-help groups rather than through a contractor — is how the value reaches the people who grew the grain.": {
+      "mr": "पिकाला त्याचे बहुतांश मूल्य प्रक्रियेतच मिळते, आणि प्रक्रिया म्हणजे काम. ते काम जिल्ह्यातच ठेवणे — आणि कंत्राटदारामार्फत नव्हे तर महिला बचत गटांमार्फत देणे — यातूनच ते मूल्य धान्य पिकवणाऱ्यांपर्यंत पोहोचते.",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Groups organised through Guruswad Agriculture and Food Association, engaged in the work rather than consulted about it.": {
+      "mr": "Guruswad Agriculture and Food Association मार्फत संघटित गट — कामाबाबत केवळ सल्ला घेतलेले नव्हे, तर प्रत्यक्ष कामात सहभागी.",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Cleaning, grading and value addition": {
+      "mr": "स्वच्छता, प्रतवारी आणि मूल्यवर्धन",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Packing and finishing work contracted to the group": {
+      "mr": "पॅकिंग व अंतिम कामाचे गटाला कंत्राट",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Training in processing, hygiene and food safety": {
+      "mr": "प्रक्रिया, स्वच्छता व अन्नसुरक्षेचे प्रशिक्षण",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Earnings paid to the group, not to an intermediary": {
+      "mr": "मोबदला गटाला दिला जातो, मध्यस्थाला नव्हे",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "First call on capacity as the CFC is commissioned": {
+      "mr": "सुविधा केंद्र सुरू होताच क्षमतेवर पहिला हक्क",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Rural employment generation": {
+      "mr": "ग्रामीण रोजगारनिर्मिती",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "A millet processed in the district employs people in the district. One moved to a city plant employs them there instead.": {
+      "mr": "जिल्ह्यात प्रक्रिया झालेले श्रीअन्न जिल्ह्यातच रोजगार देते. शहरातील कारखान्यात नेलेले तिथे रोजगार देते.",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Processing and packing work kept local": {
+      "mr": "प्रक्रिया व पॅकिंगचे काम स्थानिक पातळीवरच",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Small rural enterprises supported, not displaced": {
+      "mr": "छोट्या ग्रामीण उद्योगांना पाठबळ, विस्थापन नाही",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Shared equipment, so a small operator can take real orders": {
+      "mr": "सामायिक यंत्रसामग्री, जेणेकरून छोटा उद्योजकही खऱ्या ऑर्डर घेऊ शकेल",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Skills that remain after a season ends": {
+      "mr": "हंगाम संपल्यावरही टिकणारी कौशल्ये",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "The facility behind this work": {
+      "mr": "या कामामागील सुविधा",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Member farmers, SHG women and the harvest": {
+      "mr": "सभासद शेतकरी, बचत गटातील महिला आणि पीक",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "“The grain from our fields now reaches the world.”": {
+      "mr": "“आमच्या शेतातील धान्य आता जगभर पोहोचते.”",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "— FPO member (placeholder)": {
+      "mr": "— एफपीओ सभासद (तात्पुरते)",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "What we do together": {
+      "mr": "आम्ही एकत्र काय करतो",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "An ecosystem, not a supply chain.": {
+      "mr": "पुरवठा साखळी नव्हे, एक परिसंस्था.",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Direct sourcing": {
+      "mr": "थेट खरेदी",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Procurement straight from member farmers, through the producer company.": {
+      "mr": "उत्पादक कंपनीमार्फत सभासद शेतकऱ्यांकडून थेट खरेदी.",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Women SHGs": {
+      "mr": "महिला बचत गट",
+      "pages": [
+        "farmers-fpo-network.html",
+        "index.html"
+      ]
+    },
+    "Self-help groups engaged in processing and value addition — set out in full below.": {
+      "mr": "प्रक्रिया व मूल्यवर्धनात सहभागी बचत गट — सविस्तर खाली दिले आहे.",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Entrepreneurs": {
+      "mr": "उद्योजक",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Small rural enterprises building millet businesses.": {
+      "mr": "श्रीअन्न व्यवसाय उभारणारे छोटे ग्रामीण उद्योग.",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Farmer development": {
+      "mr": "शेतकरी विकास",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Training, better seed and climate-smart practices.": {
+      "mr": "प्रशिक्षण, उत्तम बियाणे आणि हवामान-स्मार्ट पद्धती.",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Turning raw millets into higher-value products.": {
+      "mr": "कच्च्या श्रीअन्नांचे अधिक मूल्याच्या उत्पादनांत रूपांतर.",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Join the network": {
+      "mr": "नेटवर्कमध्ये सामील व्हा",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Farmers can call or WhatsApp us directly.": {
+      "mr": "शेतकरी आम्हाला थेट कॉल किंवा व्हॉट्सॲप करू शकतात.",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Produce and products": {
+      "mr": "शेतमाल व उत्पादने",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "What the fields give us, and what we make of it.": {
+      "mr": "शेते आम्हाला काय देतात, आणि आम्ही त्यातून काय घडवतो.",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Grain is bought from member farmers through the producer company, then cleaned, graded and processed. What the grain becomes is where the farmer’s price comes from.": {
+      "mr": "धान्य उत्पादक कंपनीमार्फत सभासद शेतकऱ्यांकडून खरेदी केले जाते, मग स्वच्छ करून, प्रतवारी करून त्यावर प्रक्रिया होते. त्या धान्याचे जे बनते, तिथूनच शेतकऱ्याचा दर येतो.",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Sourced from our farmers": {
+      "mr": "आमच्या शेतकऱ्यांकडून घेतलेले",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Sorghum — jowar": {
+      "mr": "ज्वारी",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Pearl millet — bajra": {
+      "mr": "बाजरी",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "The full cropping list, season by season, to be supplied by the client.": {
+      "mr": "हंगामनिहाय संपूर्ण पीक यादी क्लायंटकडून येणे बाकी.",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Value added from it": {
+      "mr": "त्यातून मूल्यवर्धन",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Puffed sorghum snacks": {
+      "mr": "ज्वारीचे पफ स्नॅक्स",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Available": {
+      "mr": "उपलब्ध",
+      "pages": [
+        "farmers-fpo-network.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Stone-ground millet flours": {
+      "mr": "जात्यावर दळलेली श्रीअन्न पिठे",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Rava": {
+      "mr": "रवा",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Planned": {
+      "mr": "नियोजित",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Instant mixes": {
+      "mr": "इन्स्टंट मिक्स",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Rava and instant mixes are planned through the Common Facility Centre and are not yet on sale.": {
+      "mr": "रवा व इन्स्टंट मिक्स सामायिक सुविधा केंद्रामार्फत नियोजित आहेत आणि अद्याप विक्रीस नाहीत.",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Organic farming": {
+      "mr": "सेंद्रिय शेती",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Organic practice, promoted field by field.": {
+      "mr": "सेंद्रिय पद्धत, शेताशेतात रुजवलेली.",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Guruswad Agriculture and Food Association promotes organic farming across the network — the method, the inputs and the training behind it, rather than a label on a pack.": {
+      "mr": "Guruswad Agriculture and Food Association नेटवर्कभर सेंद्रिय शेतीचा प्रसार करते — पॅकवरील लेबल नव्हे, तर त्यामागील पद्धत, निविष्ठा आणि प्रशिक्षण.",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Training in organic method and input preparation": {
+      "mr": "सेंद्रिय पद्धत व निविष्ठा तयार करण्याचे प्रशिक्षण",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Soil health and crop rotation on rain-fed land": {
+      "mr": "कोरडवाहू जमिनीवर मातीचे आरोग्य व पीक फेरपालट",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Millets as a crop that already asks little of the soil": {
+      "mr": "श्रीअन्ने — मातीकडून आधीच कमी मागणारे पीक",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Farmers supported towards certification where they want it": {
+      "mr": "ज्यांना हवे त्या शेतकऱ्यांना प्रमाणनासाठी पाठबळ",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "We do not describe any product on this site as Certified Organic.": {
+      "mr": "या संकेतस्थळावरील कोणतेही उत्पादन आम्ही प्रमाणित सेंद्रिय म्हणून वर्णन करत नाही.",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Promotion of organic farming is a development activity: it is what the Association teaches and encourages across the network.": {
+      "mr": "सेंद्रिय शेतीचा प्रसार ही विकासाची कृती आहे — असोसिएशन नेटवर्कभर हेच शिकवते आणि प्रोत्साहन देते.",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Produce or a product will be called organic here only when a valid certification covers that specific lot, and the certificate will be named when it is. Until then, organic practice is described as practice — which is what it is.": {
+      "mr": "येथे शेतमाल किंवा उत्पादन सेंद्रिय म्हटले जाईल ते फक्त जेव्हा त्या विशिष्ट लॉटला वैध प्रमाणन लागू असेल, आणि तेव्हा प्रमाणपत्राचे नावही दिले जाईल. तोवर सेंद्रिय पद्धतीचे वर्णन पद्धत म्हणूनच केले जाते — कारण ती तीच आहे.",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Farmer Producer Company members, SHG women and the harvest": {
+      "mr": "शेतकरी उत्पादक कंपनीचे सभासद, बचत गटातील महिला आणि पीक",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "650 farmers, 50 Women Self-Help Groups and 50 small entrepreneurs — the agricultural ecosystem behind every pack.": {
+      "mr": "650 शेतकरी, 50 महिला बचत गट आणि 50 छोटे उद्योजक — प्रत्येक पॅकमागील कृषी परिसंस्था.",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Farmers &amp; FPO Network — Guruswad Ocean": {
+      "mr": "शेतकरी व एफपीओ नेटवर्क — Guruswad Ocean",
+      "pages": [
+        "farmers-fpo-network.html"
+      ]
+    },
+    "Import & Export — Guruswad Ocean": {
+      "mr": "आयात व निर्यात — Guruswad Ocean",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "/ Built for borders, not just shelves.": {
+      "mr": "/ सीमांसाठी घडवलेले, केवळ शेल्फसाठी नव्हे.",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Built for borders, not just": {
+      "mr": "सीमांसाठी घडवलेले, केवळ",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "shelves": {
+      "mr": "शेल्फ",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Export-grade millets and millet products, private label and custom packaging, plus import sourcing — for buyers in every market.": {
+      "mr": "निर्यात दर्जाची श्रीअन्ने व श्रीअन्न उत्पादने, प्रायव्हेट लेबल व सानुकूल पॅकेजिंग, तसेच आयात पुरवठा — प्रत्येक बाजारपेठेतील खरेदीदारांसाठी.",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Export catalogue": {
+      "mr": "निर्यात सूची",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Millet grains, flours, snacks and processed foods with full specifications.": {
+      "mr": "श्रीअन्न धान्य, पिठे, स्नॅक्स आणि प्रक्रियायुक्त पदार्थ — संपूर्ण तपशिलासह.",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Browse products": {
+      "mr": "उत्पादने पाहा",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Private label & packaging": {
+      "mr": "प्रायव्हेट लेबल व पॅकेजिंग",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Your brand, our millets — retail packs, bulk bags and custom formats.": {
+      "mr": "आपला ब्रँड, आमची श्रीअन्ने — किरकोळ पॅक, घाऊक बॅग्ज आणि सानुकूल स्वरूप.",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Discuss": {
+      "mr": "चर्चा करा",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Import enquiries": {
+      "mr": "आयात चौकशी",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Sourcing products and inputs into India through trusted partners.": {
+      "mr": "विश्वासार्ह भागीदारांमार्फत भारतात उत्पादने व निविष्ठांची आयात.",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "From Indian farms": {
+      "mr": "भारतीय शेतांपासून",
+      "pages": [
+        "import-export.html",
+        "index.html"
+      ]
+    },
+    "to global markets": {
+      "mr": "जागतिक बाजारपेठेपर्यंत",
+      "pages": [
+        "import-export.html",
+        "index.html"
+      ]
+    },
+    "Export-grade millets and millet products, private label and custom packaging — with documentation handled end to end.": {
+      "mr": "निर्यात दर्जाची श्रीअन्ने व उत्पादने, प्रायव्हेट लेबल आणि सानुकूल पॅकेजिंग — संपूर्ण कागदपत्रांसह.",
+      "pages": [
+        "import-export.html",
+        "index.html"
+      ]
+    },
+    "Request a quote": {
+      "mr": "कोटेशन मागवा",
+      "pages": [
+        "import-export.html",
+        "index.html"
+      ]
+    },
+    "United Kingdom": {
+      "mr": "युनायटेड किंगडम",
+      "pages": [
+        "import-export.html",
+        "index.html"
+      ]
+    },
+    "Potential Market": {
+      "mr": "संभाव्य बाजारपेठ",
+      "pages": [
+        "import-export.html",
+        "index.html"
+      ]
+    },
+    "Europe": {
+      "mr": "युरोप",
+      "pages": [
+        "import-export.html",
+        "index.html"
+      ]
+    },
+    "USA": {
+      "mr": "अमेरिका",
+      "pages": [
+        "import-export.html",
+        "index.html"
+      ]
+    },
+    "Saudi Arabia": {
+      "mr": "सौदी अरेबिया",
+      "pages": [
+        "import-export.html",
+        "index.html"
+      ]
+    },
+    "Target Market": {
+      "mr": "लक्ष्य बाजारपेठ",
+      "pages": [
+        "import-export.html",
+        "index.html"
+      ]
+    },
+    "UAE": {
+      "mr": "यूएई",
+      "pages": [
+        "import-export.html",
+        "index.html"
+      ]
+    },
+    "South-East Asia": {
+      "mr": "आग्नेय आशिया",
+      "pages": [
+        "import-export.html",
+        "index.html"
+      ]
+    },
+    "Australia": {
+      "mr": "ऑस्ट्रेलिया",
+      "pages": [
+        "import-export.html",
+        "index.html"
+      ]
+    },
+    "No market below is presented as an active export market. These are the territories we are working towards; trade has not commenced in them.": {
+      "mr": "खालील कोणतीही बाजारपेठ सक्रिय निर्यात बाजारपेठ म्हणून दर्शविलेली नाही. या आम्ही लक्ष्य करत असलेल्या बाजारपेठा आहेत; तेथे प्रत्यक्ष व्यापार सुरू झालेला नाही.",
+      "pages": [
+        "import-export.html",
+        "index.html"
+      ]
+    },
+    "Premium millets": {
+      "mr": "उत्तम दर्जाची श्रीअन्ने",
+      "pages": [
+        "import-export.html",
+        "index.html"
+      ]
+    },
+    "Global reach": {
+      "mr": "जागतिक पोहोच",
+      "pages": [
+        "import-export.html",
+        "index.html"
+      ]
+    },
+    "Trusted partnerships": {
+      "mr": "विश्वासार्ह भागीदाऱ्या",
+      "pages": [
+        "import-export.html",
+        "index.html"
+      ]
+    },
+    "Quality assurance": {
+      "mr": "गुणवत्ता हमी",
+      "pages": [
+        "import-export.html",
+        "index.html"
+      ]
+    },
+    "Sustainable growth": {
+      "mr": "शाश्वत वाढ",
+      "pages": [
+        "import-export.html",
+        "index.html"
+      ]
+    },
+    "Market status": {
+      "mr": "बाजारपेठेची स्थिती",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Where we are going, stated as where we are going.": {
+      "mr": "आम्ही कुठे चाललो आहोत, ते तसेच सांगितलेले.",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "We do not present any country as an active export market.": {
+      "mr": "आम्ही कोणताही देश सक्रिय निर्यात बाजारपेठ म्हणून दाखवत नाही.",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "The territories on the map are described as": {
+      "mr": "नकाशावरील प्रदेश असे वर्णिले आहेत —",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Target Markets": {
+      "mr": "लक्ष्य बाजारपेठा",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "— the priority, where buyer engagement is furthest along — or as": {
+      "mr": "— प्राधान्यक्रम, जिथे खरेदीदारांशी संवाद सर्वाधिक पुढे गेला आहे — किंवा",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Potential Markets": {
+      "mr": "संभाव्य बाजारपेठा",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    ", which are under exploration.": {
+      "mr": ", ज्या विचाराधीन आहेत.",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "A market will be shown as active only once commercial trade has commenced there, and the change is a setting the client controls. Enquiries from any territory are welcome in the meantime; our export capability does not depend on having shipped to your country before.": {
+      "mr": "एखादी बाजारपेठ सक्रिय म्हणून तेव्हाच दाखवली जाईल जेव्हा तेथे प्रत्यक्ष व्यापार सुरू होईल, आणि हा बदल क्लायंटच्या नियंत्रणातील सेटिंग आहे. तोवर कोणत्याही प्रदेशातून चौकशीचे स्वागत आहे; आमची निर्यात क्षमता आपल्या देशात याआधी माल पाठवला आहे की नाही यावर अवलंबून नाही.",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Export infrastructure": {
+      "mr": "निर्यात पायाभूत सुविधा",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "From our warehouse to your port.": {
+      "mr": "आमच्या गोदामापासून आपल्या बंदरापर्यंत.",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Grain is graded and packed under one roof, palletised for the lane it is travelling, and handed over with the documentation already prepared.": {
+      "mr": "धान्याची प्रतवारी व पॅकिंग एकाच छताखाली होते, ज्या मार्गाने जायचे त्यानुसार पॅलेटवर लावले जाते, आणि कागदपत्रे आधीच तयार करून सुपूर्द केले जाते.",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Staging and loading — palletised, wrapped and labelled before the container arrives.": {
+      "mr": "सज्जता व लोडिंग — कंटेनर येण्यापूर्वीच पॅलेटवर, गुंडाळलेले आणि लेबल लावलेले.",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Export-grade millets, graded by variety.": {
+      "mr": "निर्यात दर्जाची श्रीअन्ने, प्रकारानुसार प्रतवारी केलेली.",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "The field and the despatch bay, within sight of each other.": {
+      "mr": "शेत आणि रवानगीची जागा — एकमेकांच्या नजरेच्या टप्प्यात.",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Onward from the west-coast terminals that serve Maharashtra.": {
+      "mr": "महाराष्ट्राला सेवा देणाऱ्या पश्चिम किनाऱ्यावरील बंदरांतून पुढे.",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Request for Quotation": {
+      "mr": "कोटेशनसाठी विनंती",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Tell us what you need. We’ll quote within two working days.": {
+      "mr": "आपल्याला काय हवे ते सांगा. दोन कामकाजाच्या दिवसांत कोटेशन देऊ.",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Export-grade millets and millet products": {
+      "mr": "निर्यात दर्जाची श्रीअन्ने व श्रीअन्न उत्पादने",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Retail packs, bulk bags or private label": {
+      "mr": "किरकोळ पॅक, घाऊक बॅग्ज किंवा प्रायव्हेट लेबल",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Samples available on request": {
+      "mr": "विनंतीनुसार नमुने उपलब्ध",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "No online payment needed to enquire": {
+      "mr": "चौकशीसाठी ऑनलाइन पैसे भरण्याची गरज नाही",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "1 · Product": {
+      "mr": "१ · उत्पादन",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Product(s) *": {
+      "mr": "उत्पादन(ने) *",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "e.g. Sorghum puffs, pearl millet grain, millet flour": {
+      "mr": "उदा. ज्वारी पफ्स, बाजरी धान्य, श्रीअन्न पीठ",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "2 · Volume & packaging": {
+      "mr": "२ · प्रमाण व पॅकेजिंग",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Quantity *": {
+      "mr": "प्रमाण *",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Retail packs": {
+      "mr": "किरकोळ पॅक",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Bulk bags": {
+      "mr": "घाऊक बॅग्ज",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Custom": {
+      "mr": "सानुकूल",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Packaging": {
+      "mr": "पॅकेजिंग",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Immediately": {
+      "mr": "तातडीने",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "1–3 months": {
+      "mr": "१–३ महिने",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "3–6 months": {
+      "mr": "३–६ महिने",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Exploring": {
+      "mr": "विचाराधीन",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Timeline": {
+      "mr": "कालमर्यादा",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "3 · Destination": {
+      "mr": "३ · गंतव्यस्थान",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Destination country *": {
+      "mr": "गंतव्य देश *",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "4 · Your details": {
+      "mr": "४ · आपली माहिती",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Specifications or notes": {
+      "mr": "तपशील किंवा टिपा",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "I agree to be contacted about this request.": {
+      "mr": "या विनंतीबाबत माझ्याशी संपर्क साधण्यास माझी संमती आहे.",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Back": {
+      "mr": "मागे",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Continue": {
+      "mr": "पुढे",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Submit RFQ": {
+      "mr": "कोटेशन विनंती पाठवा",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Palletised cases staged at the loading dock for container stuffing": {
+      "mr": "कंटेनर भरण्यासाठी लोडिंग डॉकवर सज्ज पॅलेटवरील खोकी",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Jowar, bajra and other millets bagged and bowled beside the quayside": {
+      "mr": "धक्क्याशेजारी पोत्यांत व भांड्यांत ठेवलेली ज्वारी, बाजरी व इतर श्रीअन्ने",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Millets from the surrounding fields staged for despatch": {
+      "mr": "आसपासच्या शेतांतील श्रीअन्ने रवानगीसाठी सज्ज",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "A container vessel alongside at sunrise": {
+      "mr": "पहाटे धक्क्याला लागलेले कंटेनर जहाज",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Export catalogue, RFQ, country-wise enquiries and the trade infrastructure behind our international shipments.": {
+      "mr": "निर्यात सूची, कोटेशन विनंती, देशनिहाय चौकशी आणि आमच्या आंतरराष्ट्रीय खेपांमागील व्यापार सुविधा.",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Import &amp; Export — Guruswad Ocean": {
+      "mr": "आयात व निर्यात — Guruswad Ocean",
+      "pages": [
+        "import-export.html"
+      ]
+    },
+    "Guruswad Ocean · Est. in Maharashtra": {
+      "mr": "गुरुस्वाद ओशन · महाराष्ट्रात स्थापित",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "From Soil": {
+      "mr": "मातीपासून",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "to": {
+      "mr": "थेट",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Signature.": {
+      "mr": "स्वाक्षरीपर्यंत.",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Millets grown by 650 farmers, processed with science and crafted for tables across the world.": {
+      "mr": "650 शेतकऱ्यांनी पिकवलेली श्रीअन्ने — विज्ञानाने प्रक्रिया करून जगभरातील ताटांसाठी घडवलेली.",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Partner with us": {
+      "mr": "आमच्यासोबत भागीदारी करा",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "ICAR": {
+      "mr": "ICAR",
+      "pages": [
+        "index.html"
+      ],
+      "keep": true,
+      "why": "not translatable"
+    },
+    "IIMR collaboration": {
+      "mr": "IIMR सहकार्य",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Scroll": {
+      "mr": "स्क्रोल करा",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Who we are": {
+      "mr": "आम्ही कोण आहोत",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "An ancient grain, carried": {
+      "mr": "प्राचीन धान्य —",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "from soil to signature": {
+      "mr": "मातीपासून स्वाक्षरीपर्यंत",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Guruswad Ocean works with farmers at the root, refines millets with research-backed processing, and carries them to the world as brands people trust.": {
+      "mr": "गुरुस्वाद ओशन मुळापासून शेतकऱ्यांसोबत काम करते, संशोधनाधारित प्रक्रियेने श्रीअन्ने परिष्कृत करते आणि विश्वासार्ह ब्रँड म्हणून ती जगापर्यंत पोहोचवते.",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Guruswad Ocean Private Limited · Guruswad Agriculture and Food Association · CSC Sangli Jath MH Vishwabhumi FPC Ltd.": {
+      "mr": "गुरुस्वाद ओशन प्रायव्हेट लिमिटेड",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Agriculture": {
+      "mr": "शेती",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Direct sourcing through CSC Sangli Jath MH Vishwabhumi Farmer Producer Company Ltd., with training and development run through the Association.": {
+      "mr": "CSC Sangli Jath MH Vishwabhumi Farmer Producer Company Ltd. मार्फत थेट खरेदी; प्रशिक्षण व विकास उपक्रम Association मार्फत.",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Food Processing": {
+      "mr": "अन्न प्रक्रिया",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Millet processing and manufacturing, in technology collaboration with ICAR–IIMR.": {
+      "mr": "ICAR–IIMR सहकार्यातून मिळालेल्या तंत्रज्ञानासह श्रीअन्न प्रक्रिया व उत्पादन.",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Global Trade": {
+      "mr": "जागतिक व्यापार",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Export, import and private-label partnerships for buyers across markets.": {
+      "mr": "विविध बाजारपेठांतील खरेदीदारांसाठी निर्यात, आयात आणि प्रायव्हेट-लेबल भागीदारी.",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Four organisations, one chain.": {
+      "mr": "चार संस्था, एकच साखळी.",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "How the group is structured": {
+      "mr": "समूहाची रचना कशी आहे",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Mobilises farmers, aggregates their produce, and deals directly with the growers.": {
+      "mr": "शेतकऱ्यांची जोडणी, शेतमालाचे एकत्रीकरण आणि उत्पादकांशी थेट समन्वय.",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Training, women’s self-help groups, organic farming practice, value addition and the CFC.": {
+      "mr": "प्रशिक्षण, महिला बचत गट, सेंद्रिय शेतीचा प्रसार, मूल्यवर्धन आणि सामायिक सुविधा केंद्र.",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Business development, brand management, and trade at home and abroad.": {
+      "mr": "व्यवसाय विकास, ब्रँड व्यवस्थापन आणि देशांतर्गत व आंतरराष्ट्रीय व्यापार.",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "The brand our millet-based and value-added food products are sold under.": {
+      "mr": "आमची मिलेट-आधारित व मूल्यवर्धित खाद्य उत्पादने या ब्रँडखाली विकली जातात.",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "The Grain Journey": {
+      "mr": "धान्याचा प्रवास",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Five steps from a field in Maharashtra to a table anywhere.": {
+      "mr": "महाराष्ट्रातील शेतापासून जगातील कोणत्याही ताटापर्यंत — पाच टप्पे.",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Field": {
+      "mr": "शेत",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Climate-smart millets grown on rain-fed land — less water, more resilience.": {
+      "mr": "कोरडवाहू जमिनीवर पिकणारी हवामान-स्मार्ट श्रीअन्ने — कमी पाणी, अधिक लवचिकता.",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Farmer": {
+      "mr": "शेतकरी",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Our FPO buys directly from member farmers, with fair prices and field support.": {
+      "mr": "आमची एफपीओ सभासद शेतकऱ्यांकडून थेट, योग्य दरात खरेदी करते आणि शेतावर मार्गदर्शन देते.",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Processing": {
+      "mr": "प्रक्रिया",
+      "pages": [
+        "index.html",
+        "manufacturing.html"
+      ]
+    },
+    "Cleaning, grading, de-hulling and puffing under strict quality control.": {
+      "mr": "काटेकोर गुणवत्ता नियंत्रणाखाली स्वच्छता, प्रतवारी, टरफल काढणे आणि पफिंग.",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Product": {
+      "mr": "उत्पादन",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Crafted into MilletRush snacks, flours and ingredients people love.": {
+      "mr": "लोकांना आवडणारे मिलेटरश स्नॅक्स, पीठ आणि घटक.",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "World": {
+      "mr": "जग",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Packed for retail, bulk and export — ready for markets everywhere.": {
+      "mr": "किरकोळ, घाऊक आणि निर्यातीसाठी पॅक — जगभरातील बाजारपेठांसाठी सज्ज.",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "MilletRush — everyday goodness, beautifully made.": {
+      "mr": "मिलेटरश — रोजचा पौष्टिकपणा, सुंदरपणे घडवलेला.",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Our first brand turns sorghum and other millets into light, crunchy puffs and wholesome staples — the taste of tradition, made for modern life.": {
+      "mr": "आमचा पहिला ब्रँड ज्वारी व इतर श्रीअन्नांपासून हलके, कुरकुरीत पफ्स आणि पौष्टिक रोजचे पदार्थ बनवतो — परंपरेची चव, आधुनिक जीवनासाठी.",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Sorghum (Jowar)": {
+      "mr": "ज्वारी",
+      "pages": [
+        "index.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Pearl Millet (Bajra)": {
+      "mr": "बाजरी",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Millet Snacks": {
+      "mr": "श्रीअन्न स्नॅक्स",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Processed Foods": {
+      "mr": "प्रक्रिया केलेले पदार्थ",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Explore the brand": {
+      "mr": "ब्रँड पाहा",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Grown with care": {
+      "mr": "काळजीने पिकवलेले",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Processed with science": {
+      "mr": "विज्ञानाने प्रक्रिया केलेले",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Crafted into brands": {
+      "mr": "ब्रँडमध्ये घडवलेले",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Shared at the root": {
+      "mr": "मुळापर्यंत वाटलेले",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Ready for the world": {
+      "mr": "जगासाठी सज्ज",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "The Collection": {
+      "mr": "आमची उत्पादने",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Crunch that remembers where it came from.": {
+      "mr": "आपल्या मुळांची आठवण ठेवणारा कुरकुरीतपणा.",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "View all products": {
+      "mr": "सर्व उत्पादने पाहा",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Growth that is shared at the root.": {
+      "mr": "मुळापर्यंत पोहोचणारी प्रगती.",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Our Farmer Producer Company links smallholder farmers, women’s self-help groups and local entrepreneurs into one value chain — so the value of every grain returns to the village.": {
+      "mr": "आमची शेतकरी उत्पादक कंपनी अल्पभूधारक शेतकरी, महिला बचत गट आणि स्थानिक उद्योजकांना एका मूल्यसाखळीत जोडते — जेणेकरून प्रत्येक दाण्याचे मूल्य गावात परत येईल.",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Meet the network": {
+      "mr": "नेटवर्कची ओळख करून घ्या",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Millet processing line, Maharashtra": {
+      "mr": "श्रीअन्न प्रक्रिया युनिट, महाराष्ट्र",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Manufacturing & Processing": {
+      "mr": "प्रक्रिया व निर्मिती",
+      "pages": [
+        "index.html",
+        "manufacturing.html"
+      ]
+    },
+    "Tradition, refined by research.": {
+      "mr": "संशोधनाने परिष्कृत परंपरा.",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "From cleaning and grading to puffing and packing, every step is engineered for consistency, food safety and flavour.": {
+      "mr": "स्वच्छता व प्रतवारीपासून पफिंग व पॅकिंगपर्यंत — प्रत्येक टप्पा सातत्य, अन्नसुरक्षा आणि चवीसाठी आखलेला.",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Millet cleaning, grading & de-hulling": {
+      "mr": "श्रीअन्न स्वच्छता, प्रतवारी व टरफल काढणे",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Puffing and value-added product lines": {
+      "mr": "पफिंग व मूल्यवर्धित उत्पादने",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "In-house quality control at every batch": {
+      "mr": "प्रत्येक बॅचचे अंतर्गत गुणवत्ता नियंत्रण",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Product development for retail, bulk & export": {
+      "mr": "किरकोळ, घाऊक व निर्यातीसाठी उत्पादन विकास",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Technology collaboration": {
+      "mr": "तंत्रज्ञान सहकार्य",
+      "pages": [
+        "index.html",
+        "manufacturing.html"
+      ]
+    },
+    "ICAR – Indian Institute of Millets Research, Hyderabad": {
+      "mr": "आयसीएआर – भारतीय श्रीअन्न संशोधन संस्था, हैदराबाद",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Inside our facility": {
+      "mr": "आमच्या प्रकल्पाची ओळख",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "A processing line the whole district can use.": {
+      "mr": "संपूर्ण जिल्ह्याला वापरता येणारी प्रक्रिया यंत्रणा.",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Planned as shared infrastructure — cleaning, grading, milling, puffing, packing and training, open to farmers, other producer companies, women’s self-help groups and small food processors, not only to our own production.": {
+      "mr": "सामायिक सुविधा म्हणून नियोजित — स्वच्छता, प्रतवारी, दळण, पफिंग, पॅकिंग आणि प्रशिक्षण. केवळ आमच्या उत्पादनासाठी नाही, तर शेतकरी, इतर उत्पादक कंपन्या, महिला बचत गट आणि लहान अन्नप्रक्रिया उद्योजकांसाठीही खुली.",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Inside the CFC project": {
+      "mr": "सीएफसी प्रकल्पाविषयी",
+      "pages": [
+        "index.html",
+        "manufacturing.html"
+      ]
+    },
+    "Sorghum at sunrise in a Maharashtra field": {
+      "mr": "महाराष्ट्रातील शेतात पहाटेची ज्वारी",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "A member farmer in his sorghum crop at golden hour": {
+      "mr": "सायंप्रकाशात आपल्या ज्वारीच्या पिकात उभा सभासद शेतकरी",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Grain cleaning and grading on the processing line": {
+      "mr": "प्रक्रिया लाइनवर धान्याची स्वच्छता व प्रतवारी",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Puffed millet snack, finished and seasoned": {
+      "mr": "पफ केलेला श्रीअन्न स्नॅक, मसाला लावून तयार",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Containers loading at sunrise for export": {
+      "mr": "पहाटे निर्यातीसाठी भरले जाणारे कंटेनर",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Millet processing line under daylight": {
+      "mr": "दिवसाच्या उजेडात श्रीअन्न प्रक्रिया लाइन",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Introduction": {
+      "mr": "परिचय",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "The grain journey": {
+      "mr": "धान्याचा प्रवास",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Guruswad Ocean Private Limited — a vertically integrated millet company connecting Maharashtra’s farmers to tables across the world.": {
+      "mr": "Guruswad Ocean Private Limited — महाराष्ट्रातील शेतकऱ्यांना जगभरातील ताटांशी जोडणारी एकात्मिक श्रीअन्न कंपनी.",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "Investment & Partnership — Guruswad Ocean": {
+      "mr": "गुंतवणूक व भागीदारी — Guruswad Ocean",
+      "pages": [
+        "investment-partnership.html"
+      ]
+    },
+    "/ The future grows in millets.": {
+      "mr": "/ भविष्य श्रीअन्नांत उगवते.",
+      "pages": [
+        "investment-partnership.html"
+      ]
+    },
+    "The future grows in": {
+      "mr": "भविष्य उगवते",
+      "pages": [
+        "investment-partnership.html"
+      ]
+    },
+    "millets": {
+      "mr": "श्रीअन्ने",
+      "pages": [
+        "investment-partnership.html"
+      ]
+    },
+    "An integrated millet company with a farmer base, processing capability and its own brands — open to investors and strategic partners.": {
+      "mr": "शेतकरी आधार, प्रक्रिया क्षमता आणि स्वतःचे ब्रँड असलेली एकात्मिक श्रीअन्न कंपनी — गुंतवणूकदार व धोरणात्मक भागीदारांसाठी खुली.",
+      "pages": [
+        "investment-partnership.html"
+      ]
+    },
+    "The opportunity": {
+      "mr": "संधी",
+      "pages": [
+        "investment-partnership.html"
+      ]
+    },
+    "Why millets. Why now. Why us.": {
+      "mr": "श्रीअन्नेच का. आताच का. आम्हीच का.",
+      "pages": [
+        "investment-partnership.html"
+      ]
+    },
+    "A growing global category": {
+      "mr": "वेगाने वाढणारे जागतिक क्षेत्र",
+      "pages": [
+        "investment-partnership.html"
+      ]
+    },
+    "Independent research firms forecast steady growth in the global millet market as demand for healthy, climate-resilient grains rises.": {
+      "mr": "आरोग्यदायी, हवामान-सहनशील धान्यांची मागणी वाढत असताना जागतिक श्रीअन्न बाजारपेठेत स्थिर वाढीचा अंदाज स्वतंत्र संशोधन संस्थांनी वर्तवला आहे.",
+      "pages": [
+        "investment-partnership.html"
+      ]
+    },
+    "Secure sourcing": {
+      "mr": "निश्चित पुरवठा",
+      "pages": [
+        "investment-partnership.html"
+      ]
+    },
+    "A Farmer Producer Company with 650 farmers gives traceable, reliable supply.": {
+      "mr": "650 शेतकऱ्यांची शेतकरी उत्पादक कंपनी शोधता येणारा, विश्वासार्ह पुरवठा देते.",
+      "pages": [
+        "investment-partnership.html"
+      ]
+    },
+    "Science & brands": {
+      "mr": "विज्ञान व ब्रँड",
+      "pages": [
+        "investment-partnership.html"
+      ]
+    },
+    "ICAR-IIMR technology collaboration and a consumer brand, MilletRush, already in market.": {
+      "mr": "ICAR-IIMR सोबत तंत्रज्ञान सहकार्य आणि बाजारात आलेला ग्राहक ब्रँड MilletRush.",
+      "pages": [
+        "investment-partnership.html"
+      ]
+    },
+    "Partnership models": {
+      "mr": "भागीदारीचे प्रकार",
+      "pages": [
+        "investment-partnership.html"
+      ]
+    },
+    "Ways to grow together.": {
+      "mr": "एकत्र वाढण्याचे मार्ग.",
+      "pages": [
+        "investment-partnership.html"
+      ]
+    },
+    "Export partnerships": {
+      "mr": "निर्यात भागीदाऱ्या",
+      "pages": [
+        "investment-partnership.html"
+      ]
+    },
+    "Investment opportunities, strategic partnerships and corporate collaboration in the millet processing sector.": {
+      "mr": "श्रीअन्न प्रक्रिया क्षेत्रातील गुंतवणूक संधी, धोरणात्मक भागीदाऱ्या आणि कॉर्पोरेट सहकार्य.",
+      "pages": [
+        "investment-partnership.html"
+      ]
+    },
+    "Investment &amp; Partnership — Guruswad Ocean": {
+      "mr": "गुंतवणूक व भागीदारी — Guruswad Ocean",
+      "pages": [
+        "investment-partnership.html"
+      ]
+    },
+    "Manufacturing & Processing — Guruswad Ocean": {
+      "mr": "प्रक्रिया व निर्मिती — Guruswad Ocean",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "/ Tradition, refined by research.": {
+      "mr": "/ परंपरा, संशोधनाने परिष्कृत.",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Tradition, refined by": {
+      "mr": "परंपरा, परिष्कृत केली",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "research": {
+      "mr": "संशोधन",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Millet processing infrastructure, product development and quality control — built for retail, bulk and export.": {
+      "mr": "श्रीअन्न प्रक्रिया सुविधा, उत्पादन विकास आणि गुणवत्ता नियंत्रण — किरकोळ, घाऊक व निर्यातीसाठी उभारलेले.",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "The process": {
+      "mr": "प्रक्रिया",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Six steps. Zero shortcuts.": {
+      "mr": "सहा टप्पे. एकही शॉर्टकट नाही.",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Cleaning": {
+      "mr": "स्वच्छता",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Removal of stones, dust and foreign matter.": {
+      "mr": "दगड, धूळ व परकीय घटक काढून टाकणे.",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Grading": {
+      "mr": "प्रतवारी",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Sorting by size and quality for uniform processing.": {
+      "mr": "एकसमान प्रक्रियेसाठी आकार व गुणवत्तेनुसार वर्गीकरण.",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "De-hulling": {
+      "mr": "टरफल काढणे",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Removing the outer husk while keeping nutrition.": {
+      "mr": "पोषण टिकवून बाहेरचे टरफल काढणे.",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Puffing, milling and value-added production.": {
+      "mr": "पफिंग, दळण आणि मूल्यवर्धित उत्पादन.",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Quality control": {
+      "mr": "गुणवत्ता नियंत्रण",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Batch checks for safety, moisture and taste.": {
+      "mr": "सुरक्षा, आर्द्रता व चवीसाठी बॅच तपासणी.",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Packing": {
+      "mr": "पॅकिंग",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Retail, bulk and export-grade packaging.": {
+      "mr": "किरकोळ, घाऊक व निर्यात दर्जाचे पॅकेजिंग.",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "In-house quality control, every batch": {
+      "mr": "प्रत्येक बॅचची आमच्याच ठिकाणी गुणवत्ता तपासणी",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Infrastructure": {
+      "mr": "पायाभूत सुविधा",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Built for consistency at scale.": {
+      "mr": "मोठ्या प्रमाणात सातत्यासाठी उभारलेले.",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Add details of the processing unit, machinery and capacity in the page editor.": {
+      "mr": "प्रक्रिया युनिट, यंत्रसामग्री व क्षमतेचा तपशील पान संपादकात भरा.",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "In technology collaboration with ICAR – Indian Institute of Millets Research.": {
+      "mr": "ICAR – भारतीय श्रीअन्न संशोधन संस्थेसोबत तंत्रज्ञान सहकार्यातून.",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "ICAR-IIMR, Hyderabad, is India’s national centre for millet research. Our collaboration brings research-backed processing know-how to our products.": {
+      "mr": "ICAR-IIMR, हैदराबाद हे भारताचे श्रीअन्न संशोधनाचे राष्ट्रीय केंद्र आहे. आमच्या सहकार्यातून संशोधनाधारित प्रक्रिया ज्ञान आमच्या उत्पादनांपर्यंत पोहोचते.",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "The documented scope of the collaboration is to be supplied by the client and stated here. Until it is, this page claims a technology collaboration and nothing more specific — no joint certification, endorsement or approval is implied.": {
+      "mr": "सहकार्याची नोंदवलेली व्याप्ती क्लायंटकडून येऊन येथे नमूद होणे बाकी आहे. तोवर हे पान केवळ तंत्रज्ञान सहकार्याचा दावा करते, त्याहून अधिक विशिष्ट काही नाही — कोणतेही संयुक्त प्रमाणन, समर्थन किंवा मान्यता सूचित केलेली नाही.",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Product development": {
+      "mr": "उत्पादन विकास",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "New millet formats, recipes and shelf-life studies.": {
+      "mr": "नवी श्रीअन्न रूपे, पाककृती आणि टिकवणक्षमतेचा अभ्यास.",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Quality & safety": {
+      "mr": "गुणवत्ता व सुरक्षा",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Documented standards and testing at every batch.": {
+      "mr": "नोंदवलेली मानके आणि प्रत्येक बॅचची तपासणी.",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Institutional support": {
+      "mr": "संस्थात्मक पाठबळ",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Guided by the departments that know the district.": {
+      "mr": "जिल्हा जाणणाऱ्या विभागांच्या मार्गदर्शनाखाली.",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "The work is carried out with the support and guidance of government departments working in agriculture and rural development in Maharashtra.": {
+      "mr": "हे काम महाराष्ट्रातील कृषी व ग्रामविकास क्षेत्रात कार्यरत शासकीय विभागांच्या पाठबळ व मार्गदर्शनाखाली केले जाते.",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Department of Agriculture": {
+      "mr": "कृषी विभाग",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Scheme guidance and extension support to the producer company and the farmers in it.": {
+      "mr": "उत्पादक कंपनीला व तिच्या शेतकऱ्यांना योजनांचे मार्गदर्शन आणि विस्तार सेवा.",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "ATMA": {
+      "mr": "ATMA",
+      "pages": [
+        "manufacturing.html"
+      ],
+      "keep": true,
+      "why": "not translatable"
+    },
+    "The Agricultural Technology Management Agency — technology dissemination, demonstrations and farmer training at district level.": {
+      "mr": "कृषी तंत्रज्ञान व्यवस्थापन यंत्रणा (आत्मा) — जिल्हा पातळीवर तंत्रज्ञान प्रसार, प्रात्यक्षिके आणि शेतकरी प्रशिक्षण.",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Other government departments": {
+      "mr": "इतर शासकीय विभाग",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Support and guidance as applicable to the producer company, the Association and the Common Facility Centre.": {
+      "mr": "उत्पादक कंपनी, असोसिएशन आणि सामायिक सुविधा केंद्राला लागू असेल तसे पाठबळ व मार्गदर्शन.",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "No official logo or emblem is shown here.": {
+      "mr": "येथे कोणतेही अधिकृत चिन्ह किंवा बोधचिन्ह दाखवलेले नाही.",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Government and institutional marks will be used only with written permission from the department concerned, so the departments are named in text until that permission is in hand.": {
+      "mr": "शासकीय व संस्थात्मक चिन्हे संबंधित विभागाच्या लेखी परवानगीनेच वापरली जातील; ती परवानगी मिळेपर्यंत विभागांची नावे मजकुरातच दिली आहेत.",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "The specific schemes, programmes and letters of support behind each name are to be confirmed by the client before launch.": {
+      "mr": "प्रत्येक नावामागील विशिष्ट योजना, कार्यक्रम व पाठबळाची पत्रे प्रक्षेपणापूर्वी क्लायंटकडून निश्चित होणे बाकी.",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "And a second line, for everybody else.": {
+      "mr": "आणि दुसरी लाइन, बाकी सर्वांसाठी.",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Everything above is our own processing. Alongside it, a Common Facility Centre is planned as shared infrastructure — the same kind of equipment, open to other farmers, producer companies, women’s self-help groups and small processors.": {
+      "mr": "वरील सर्व आमची स्वतःची प्रक्रिया आहे. त्याच्या जोडीने, सामायिक पायाभूत सुविधा म्हणून एक सामायिक सुविधा केंद्र नियोजित आहे — तशाच प्रकारची यंत्रसामग्री, इतर शेतकरी, उत्पादक कंपन्या, महिला बचत गट आणि छोट्या प्रक्रिया उद्योजकांसाठी खुली.",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "In-house quality control on every batch": {
+      "mr": "प्रत्येक बॅचची आमच्याच ठिकाणी गुणवत्ता तपासणी",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Cleaning, grading, dehulling, puffing and quality control — how millet becomes food under one roof.": {
+      "mr": "स्वच्छता, प्रतवारी, टरफल काढणे, पफिंग आणि गुणवत्ता नियंत्रण — एकाच छताखाली श्रीअन्नाचे अन्न कसे होते.",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "Manufacturing &amp; Processing — Guruswad Ocean": {
+      "mr": "प्रक्रिया व निर्मिती — Guruswad Ocean",
+      "pages": [
+        "manufacturing.html"
+      ]
+    },
+    "/ News & Updates": {
+      "mr": "/ बातम्या व घडामोडी",
+      "pages": [
+        "news.html"
+      ]
+    },
+    "The Millet Journal": {
+      "mr": "मिलेट जर्नल",
+      "pages": [
+        "news.html"
+      ]
+    },
+    "News &": {
+      "mr": "बातम्या व",
+      "pages": [
+        "news.html"
+      ]
+    },
+    "Updates": {
+      "mr": "घडामोडी",
+      "pages": [
+        "news.html"
+      ]
+    },
+    "Company news, trade fairs, farmer stories and everything millets.": {
+      "mr": "कंपनीच्या बातम्या, व्यापार मेळावे, शेतकऱ्यांच्या कहाण्या आणि श्रीअन्नांविषयी सर्व काही.",
+      "pages": [
+        "news.html"
+      ]
+    },
+    "Nothing here yet. Please check back soon.": {
+      "mr": "येथे अद्याप काही नाही. कृपया लवकरच पुन्हा पाहा.",
+      "pages": [
+        "news.html"
+      ]
+    },
+    "Announcements, recognitions and press from Guruswad Ocean and MilletRush.": {
+      "mr": "Guruswad Ocean व MilletRush कडील घोषणा, सन्मान व प्रसिद्धी.",
+      "pages": [
+        "news.html"
+      ]
+    },
+    "Privacy Policy — Guruswad Ocean": {
+      "mr": "गोपनीयता धोरण — Guruswad Ocean",
+      "pages": [
+        "privacy-policy.html"
+      ]
+    },
+    "· Privacy": {
+      "mr": "· गोपनीयता",
+      "pages": [
+        "privacy-policy.html"
+      ]
+    },
+    "How we handle the information you send us.": {
+      "mr": "आपण पाठवलेल्या माहितीचे आम्ही काय करतो.",
+      "pages": [
+        "privacy-policy.html"
+      ]
+    },
+    "Last updated 20 November 2026. This page is a working draft prepared by Imperial Tech Innovations; Guruswad Ocean should have it reviewed by their legal adviser before launch.": {
+      "mr": "शेवटचे अद्ययावत: २० नोव्हेंबर २०२६. हे पान Imperial Tech Innovations ने तयार केलेला कार्यरत मसुदा आहे; प्रक्षेपणापूर्वी Guruswad Ocean ने ते आपल्या कायदेशीर सल्लागाराकडून तपासून घ्यावे.",
+      "pages": [
+        "privacy-policy.html",
+        "shipping-returns.html",
+        "terms.html"
+      ]
+    },
+    "What we collect": {
+      "mr": "आम्ही काय गोळा करतो",
+      "pages": [
+        "privacy-policy.html"
+      ]
+    },
+    "When you submit an enquiry we store the fields you fill in — your name, company, email, phone, country and your message — together with the page you sent it from, the language you were reading in, and a campaign tag if you arrived from one. Nothing else is recorded.": {
+      "mr": "आपण चौकशी पाठवता तेव्हा आपण भरलेली माहिती आम्ही साठवतो — आपले नाव, कंपनी, ईमेल, दूरध्वनी, देश आणि आपला संदेश — तसेच आपण ती कोणत्या पानावरून पाठवली, कोणत्या भाषेत वाचत होता, आणि मोहिमेतून आला असल्यास तिचा टॅग. याखेरीज काहीही नोंदवले जात नाही.",
+      "pages": [
+        "privacy-policy.html"
+      ]
+    },
+    "Why we hold it": {
+      "mr": "आम्ही ती का ठेवतो",
+      "pages": [
+        "privacy-policy.html"
+      ]
+    },
+    "Only to answer you and to keep a record of the conversation. Enquiries are routed to the business address for their type and stored in the site’s own admin.": {
+      "mr": "केवळ आपल्याला उत्तर देण्यासाठी आणि संवादाची नोंद ठेवण्यासाठी. चौकशी तिच्या प्रकारानुसार संबंधित व्यावसायिक पत्त्यावर पाठवली जाते आणि संकेतस्थळाच्या स्वतःच्या प्रशासनात साठवली जाते.",
+      "pages": [
+        "privacy-policy.html"
+      ]
+    },
+    "Who sees it": {
+      "mr": "ते कोण पाहते",
+      "pages": [
+        "privacy-policy.html"
+      ]
+    },
+    "Our team. We do not sell enquiry data, and we do not pass it to third parties except the services that carry it — our email provider, and Cloudflare Turnstile, which checks that a submission is not automated.": {
+      "mr": "आमची टीम. आम्ही चौकशीची माहिती विकत नाही, आणि ती वाहून नेणाऱ्या सेवा वगळता इतर कोणाला देत नाही — आमचा ईमेल पुरवठादार, आणि Cloudflare Turnstile, जे सादरीकरण स्वयंचलित नाही याची खात्री करते.",
+      "pages": [
+        "privacy-policy.html"
+      ]
+    },
+    "How long we keep it": {
+      "mr": "आम्ही ती किती काळ ठेवतो",
+      "pages": [
+        "privacy-policy.html"
+      ]
+    },
+    "For as long as the enquiry is commercially relevant. Write to us at the address on the Contact page and we will delete your record.": {
+      "mr": "जोवर ती चौकशी व्यावसायिकदृष्ट्या संबंधित आहे तोवर. संपर्क पानावरील पत्त्यावर आम्हाला लिहा, आम्ही आपली नोंद हटवू.",
+      "pages": [
+        "privacy-policy.html"
+      ]
+    },
+    "Your rights": {
+      "mr": "आपले हक्क",
+      "pages": [
+        "privacy-policy.html"
+      ]
+    },
+    "You can ask us what we hold about you, ask for it to be corrected, or ask for it to be erased. We will respond within one working week.": {
+      "mr": "आमच्याकडे आपली कोणती माहिती आहे हे आपण विचारू शकता, ती दुरुस्त करण्यास किंवा हटवण्यास सांगू शकता. आम्ही एका कामकाजाच्या आठवड्यात उत्तर देऊ.",
+      "pages": [
+        "privacy-policy.html"
+      ]
+    },
+    "Cookies": {
+      "mr": "कुकीज",
+      "pages": [
+        "privacy-policy.html"
+      ]
+    },
+    "This site sets no advertising cookies. Analytics, where enabled, is configured to respect your browser’s Do Not Track setting.": {
+      "mr": "हे संकेतस्थळ जाहिरातीच्या कुकीज ठेवत नाही. जिथे विश्लेषण सुरू असेल, तिथे ते आपल्या ब्राउझरच्या Do Not Track सेटिंगचा मान राखते.",
+      "pages": [
+        "privacy-policy.html"
+      ]
+    },
+    "Contact": {
+      "mr": "संपर्क",
+      "pages": [
+        "privacy-policy.html",
+        "shipping-returns.html",
+        "terms.html"
+      ]
+    },
+    "Questions about this page? Write to us through the": {
+      "mr": "या पानाविषयी प्रश्न आहेत? आम्हाला लिहा —",
+      "pages": [
+        "privacy-policy.html",
+        "shipping-returns.html",
+        "terms.html"
+      ]
+    },
+    "enquiry hub": {
+      "mr": "चौकशी केंद्र",
+      "pages": [
+        "privacy-policy.html",
+        "shipping-returns.html",
+        "terms.html"
+      ]
+    },
+    "Breadcrumb": {
+      "mr": "मार्गदर्शक पट्टी",
+      "pages": [
+        "privacy-policy.html",
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shipping-returns.html",
+        "terms.html"
+      ]
+    },
+    "How Guruswad Ocean handles the information you send through this website.": {
+      "mr": "या संकेतस्थळावरून आपण पाठवलेल्या माहितीचे Guruswad Ocean काय करते.",
+      "pages": [
+        "privacy-policy.html"
+      ]
+    },
+    "Pearl Millet Flour — MilletRush | Guruswad Ocean": {
+      "mr": "बाजरी पीठ — MilletRush | Guruswad Ocean",
+      "pages": [
+        "product-bajra-flour.html"
+      ]
+    },
+    "Price on request": {
+      "mr": "दर विनंतीनुसार",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Pack size, destination and volume decide the rate, so every price is quoted against the enquiry rather than listed.": {
+      "mr": "पॅक आकार, गंतव्यस्थान आणि प्रमाण यावर दर ठरतो, त्यामुळे प्रत्येक दर यादीत न देता चौकशीनुसार दिला जातो.",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Pearl millet cleaned, graded and stone-ground slowly, so the flour stays cool and keeps the grain’s own aroma.": {
+      "mr": "बाजरी स्वच्छ करून, प्रतवारी करून संथपणे जात्यावर दळलेली — त्यामुळे पीठ थंड राहते आणि धान्याचा स्वतःचा सुगंध टिकतो.",
+      "pages": [
+        "product-bajra-flour.html"
+      ]
+    },
+    "Stone-ground, not heat-milled": {
+      "mr": "जात्यावर दळलेले, उष्णतेने नव्हे",
+      "pages": [
+        "product-bajra-flour.html"
+      ]
+    },
+    "Cleaned and graded before milling": {
+      "mr": "दळण्यापूर्वी स्वच्छ करून प्रतवारी केलेले",
+      "pages": [
+        "product-bajra-flour.html"
+      ]
+    },
+    "Single grain — nothing blended in": {
+      "mr": "एकच धान्य — दुसरे काहीही मिसळलेले नाही",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-jowar-flour.html"
+      ]
+    },
+    "Pack sizes": {
+      "mr": "पॅक आकार",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "500 g · 1 kg · 5 kg · 25 kg bulk": {
+      "mr": "५०० ग्रॅम · १ किलो · ५ किलो · २५ किलो घाऊक",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-jowar-flour.html"
+      ]
+    },
+    "Minimum order": {
+      "mr": "किमान ऑर्डर",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "1 × 20ft container": {
+      "mr": "१ × २० फूट कंटेनर",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Lead time": {
+      "mr": "पुरवठा कालावधी",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Confirmed with each quotation": {
+      "mr": "प्रत्येक कोटेशनसोबत निश्चित",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Request a quotation": {
+      "mr": "कोटेशन मागवा",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Bulk order enquiry": {
+      "mr": "घाऊक ऑर्डर चौकशी",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Ask on WhatsApp": {
+      "mr": "व्हॉट्सॲपवर विचारा",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Export documentation prepared in-house": {
+      "mr": "निर्यात कागदपत्रे आमच्याच ठिकाणी तयार",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Pre-shipment inspection on every consignment": {
+      "mr": "प्रत्येक खेपेची रवानगीपूर्व तपासणी",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Container and LCL loading from Maharashtra": {
+      "mr": "महाराष्ट्रातून कंटेनर व एलसीएल लोडिंग",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Specifications & Packaging": {
+      "mr": "तपशील व पॅकेजिंग",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Ingredients & Nutrition": {
+      "mr": "घटक व पोषणमूल्ये",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Export & trade": {
+      "mr": "निर्यात व व्यापार",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Millet type": {
+      "mr": "श्रीअन्नाचा प्रकार",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Pearl millet (Bajra)": {
+      "mr": "बाजरी",
+      "pages": [
+        "product-bajra-flour.html"
+      ]
+    },
+    "Sourcing region": {
+      "mr": "खरेदीचा प्रदेश",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "FPO villages, Maharashtra": {
+      "mr": "एफपीओ गावे, महाराष्ट्र",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Pack sizes available": {
+      "mr": "उपलब्ध पॅक आकार",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Shelf life": {
+      "mr": "टिकवणक्षमता",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "6 months from packing": {
+      "mr": "पॅकिंगपासून ६ महिने",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Storage": {
+      "mr": "साठवण",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Store in a cool, dry place, away from direct sunlight": {
+      "mr": "थंड, कोरड्या जागी, थेट सूर्यप्रकाशापासून दूर ठेवा",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "HS code (export)": {
+      "mr": "एचएस कोड (निर्यात)",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "— indicative, to be confirmed with the CHA": {
+      "mr": "— सूचक, सीएचएकडून निश्चित करून घ्यावे",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Export MOQ": {
+      "mr": "किमान निर्यात ऑर्डर",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Ingredients": {
+      "mr": "घटक",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "100% pearl millet (bajra).": {
+      "mr": "१००% बाजरी.",
+      "pages": [
+        "product-bajra-flour.html"
+      ]
+    },
+    "Nutrition — per 100 g": {
+      "mr": "पोषणमूल्ये — प्रति १०० ग्रॅम",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Energy": {
+      "mr": "ऊर्जा",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Protein": {
+      "mr": "प्रथिने",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Carbohydrate": {
+      "mr": "कर्बोदके",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "of which sugars": {
+      "mr": "त्यापैकी साखर",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Total fat": {
+      "mr": "एकूण स्निग्धांश",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Dietary fibre": {
+      "mr": "आहारातील तंतू",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Iron": {
+      "mr": "लोह",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Sodium": {
+      "mr": "सोडियम",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Values are filled from the FSSAI-recognised laboratory’s certificate of analysis. We publish nothing on a food label that a report does not support.": {
+      "mr": "मूल्ये FSSAI-मान्यताप्राप्त प्रयोगशाळेच्या विश्लेषण प्रमाणपत्रातून भरली जातात. अहवालाचा आधार नसलेले काहीही आम्ही अन्न लेबलवर प्रसिद्ध करत नाही.",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Available for export in retail packs, bulk sacks and private-label cartons. Documentation, pre-shipment inspection and container loading are handled in-house.": {
+      "mr": "किरकोळ पॅक, घाऊक पोती आणि प्रायव्हेट-लेबल खोक्यांत निर्यातीसाठी उपलब्ध. कागदपत्रे, रवानगीपूर्व तपासणी आणि कंटेनर लोडिंग आमच्याच ठिकाणी केले जाते.",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Packing options": {
+      "mr": "पॅकिंग पर्याय",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Retail pack, bulk sack, private label": {
+      "mr": "किरकोळ पॅक, घाऊक पोते, प्रायव्हेट लेबल",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Documentation": {
+      "mr": "कागदपत्रे",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Invoice, packing list, certificate of origin, phytosanitary certificate where required": {
+      "mr": "बीजक, पॅकिंग यादी, उगम प्रमाणपत्र आणि आवश्यक तेथे वनस्पती-स्वास्थ्य प्रमाणपत्र",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Confirmed against each enquiry": {
+      "mr": "प्रत्येक चौकशीनुसार निश्चित",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Request an export quote": {
+      "mr": "निर्यात कोटेशन मागवा",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "From the field": {
+      "mr": "शेतातून",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Every grain has a name, a field and a family.": {
+      "mr": "प्रत्येक दाण्याला नाव आहे, शेत आहे, कुटुंब आहे.",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Pearl millet (Bajra), sourced directly from our Farmer Producer Company network across Maharashtra — cleaned, graded and processed under one roof.": {
+      "mr": "बाजरी, महाराष्ट्रभरातील आमच्या शेतकरी उत्पादक कंपनी नेटवर्ककडून थेट घेतलेली — एकाच छताखाली स्वच्छ, प्रतवारी व प्रक्रिया केलेली.",
+      "pages": [
+        "product-bajra-flour.html"
+      ]
+    },
+    "Meet our farmers": {
+      "mr": "आमच्या शेतकऱ्यांना भेटा",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "How it is made": {
+      "mr": "ते कसे बनते",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "More from the range": {
+      "mr": "श्रेणीतील आणखी",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "You may also like.": {
+      "mr": "हेही आवडू शकेल.",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "View image 1": {
+      "mr": "प्रतिमा १ पाहा",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "View image 2": {
+      "mr": "प्रतिमा २ पाहा",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "View image 3": {
+      "mr": "प्रतिमा ३ पाहा",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "View image 4": {
+      "mr": "प्रतिमा ४ पाहा",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Product information": {
+      "mr": "उत्पादन माहिती",
+      "pages": [
+        "product-bajra-flour.html",
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "terms.html"
+      ]
+    },
+    "Sorghum Puffs — Classic Salted — MilletRush | Guruswad Ocean": {
+      "mr": "ज्वारी पफ्स — क्लासिक सॉल्टेड — MilletRush | Guruswad Ocean",
+      "pages": [
+        "product-classic-salted.html"
+      ]
+    },
+    "The one that started the range. Whole sorghum, puffed with hot air rather than fried, and seasoned with nothing more than salt — so the grain itself is what you taste.": {
+      "mr": "या श्रेणीची सुरुवात करणारे उत्पादन. अखंड ज्वारी, तळून नव्हे तर गरम हवेवर पफ केलेली, आणि मिठाशिवाय दुसरा कोणताही मसाला नाही — त्यामुळे चवीला धान्यच जाणवते.",
+      "pages": [
+        "product-classic-salted.html"
+      ]
+    },
+    "Air-puffed, never fried": {
+      "mr": "हवेवर पफ केलेले, तळलेले नाही",
+      "pages": [
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Single-grain sorghum from our FPO villages": {
+      "mr": "आमच्या एफपीओ गावांतील शुद्ध ज्वारी",
+      "pages": [
+        "product-classic-salted.html"
+      ]
+    },
+    "No palm oil, no maida, no added colour": {
+      "mr": "पाम तेल नाही, मैदा नाही, रंग घातलेला नाही",
+      "pages": [
+        "product-classic-salted.html"
+      ]
+    },
+    "70 g · 200 g · 1 kg · 10 kg bulk": {
+      "mr": "७० ग्रॅम · २०० ग्रॅम · १ किलो · १० किलो घाऊक",
+      "pages": [
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Puffed sorghum (jowar), edible salt, sunflower oil.": {
+      "mr": "पफ केलेली ज्वारी, खाद्य मीठ, सूर्यफूल तेल.",
+      "pages": [
+        "product-classic-salted.html"
+      ]
+    },
+    "Sorghum (Jowar), sourced directly from our Farmer Producer Company network across Maharashtra — cleaned, graded and processed under one roof.": {
+      "mr": "ज्वारी, महाराष्ट्रभरातील आमच्या शेतकरी उत्पादक कंपनी नेटवर्ककडून थेट घेतलेली — एकाच छताखाली स्वच्छ, प्रतवारी व प्रक्रिया केलेली.",
+      "pages": [
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-jowar-flour.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Sorghum Puffs — Tangy Tomato": {
+      "mr": "ज्वारी पफ्स — टँगी टोमॅटो",
+      "pages": [
+        "product-classic-salted.html",
+        "product-desi-masala.html",
+        "product-peri-peri.html",
+        "product-tangy-tomato.html",
+        "shop.html"
+      ]
+    },
+    "The one that started the range. Whole sorghum, puffed with hot air rather than fried, and seasoned with nothing more than salt — so the grain itself is wha": {
+      "mr": "या श्रेणीची सुरुवात करणारे उत्पादन. अखंड ज्वारी, तळून नव्हे तर गरम हवेवर पफ केलेली, आणि मिठाशिवाय दुसरा कोणताही मसाला नाही — त्यामुळे धान्याची स्वतःची चव",
+      "pages": [
+        "product-classic-salted.html"
+      ]
+    },
+    "Sorghum Puffs — Desi Masala — MilletRush | Guruswad Ocean": {
+      "mr": "ज्वारी पफ्स — देसी मसाला — MilletRush | Guruswad Ocean",
+      "pages": [
+        "product-desi-masala.html"
+      ]
+    },
+    "The masala every Indian kitchen already knows, carried on puffed sorghum instead of fried flour.": {
+      "mr": "प्रत्येक भारतीय स्वयंपाकघराला माहीत असलेला मसाला — तळलेल्या पिठावर नव्हे, पफ केलेल्या ज्वारीवर.",
+      "pages": [
+        "product-desi-masala.html"
+      ]
+    },
+    "Classic Indian spice blend": {
+      "mr": "पारंपरिक भारतीय मसाला",
+      "pages": [
+        "product-desi-masala.html"
+      ]
+    },
+    "No palm oil, no maida": {
+      "mr": "पाम तेल नाही, मैदा नाही",
+      "pages": [
+        "product-desi-masala.html"
+      ]
+    },
+    "Puffed sorghum (jowar), masala seasoning (spices, condiments, edible salt), sunflower oil.": {
+      "mr": "पफ केलेली ज्वारी, मसाला (मसाले, पदार्थ, खाद्य मीठ), सूर्यफूल तेल.",
+      "pages": [
+        "product-desi-masala.html"
+      ]
+    },
+    "Sorghum Flour — MilletRush | Guruswad Ocean": {
+      "mr": "ज्वारी पीठ — MilletRush | Guruswad Ocean",
+      "pages": [
+        "product-jowar-flour.html"
+      ]
+    },
+    "Sorghum Flour": {
+      "mr": "ज्वारी पीठ",
+      "pages": [
+        "product-jowar-flour.html",
+        "shop.html"
+      ]
+    },
+    "Jowar · Stone-ground": {
+      "mr": "ज्वारी · जात्यावर दळलेले",
+      "pages": [
+        "product-jowar-flour.html",
+        "shop.html"
+      ]
+    },
+    "Everyday jowar flour from the same grain that goes into our puffs — cleaned, de-stoned and stone-ground in small batches.": {
+      "mr": "आमच्या पफ्समध्ये जाणाऱ्या त्याच धान्यापासून रोजचे ज्वारी पीठ — स्वच्छ करून, दगड काढून छोट्या बॅचमध्ये जात्यावर दळलेले.",
+      "pages": [
+        "product-jowar-flour.html"
+      ]
+    },
+    "Stone-ground in small batches": {
+      "mr": "छोट्या बॅचमध्ये जात्यावर दळलेले",
+      "pages": [
+        "product-jowar-flour.html"
+      ]
+    },
+    "De-stoned and graded first": {
+      "mr": "आधी दगड काढून प्रतवारी केलेले",
+      "pages": [
+        "product-jowar-flour.html"
+      ]
+    },
+    "100% sorghum (jowar).": {
+      "mr": "१००% ज्वारी.",
+      "pages": [
+        "product-jowar-flour.html"
+      ]
+    },
+    "Sorghum Puffs — Peri-Peri — MilletRush | Guruswad Ocean": {
+      "mr": "ज्वारी पफ्स — पेरी-पेरी — MilletRush | Guruswad Ocean",
+      "pages": [
+        "product-peri-peri.html"
+      ]
+    },
+    "Bright, lifted heat over the same air-puffed sorghum. A chilli and herb seasoning that builds rather than burns.": {
+      "mr": "त्याच हवेवर पफ केलेल्या ज्वारीवर उठावदार तिखटपणा. जाळणारा नव्हे, हळूहळू चढणारा मिरची व वनस्पतींचा मसाला.",
+      "pages": [
+        "product-peri-peri.html"
+      ]
+    },
+    "Seasoning blended in-house": {
+      "mr": "मसाला आमच्याच ठिकाणी मिसळलेला",
+      "pages": [
+        "product-peri-peri.html"
+      ]
+    },
+    "No artificial colour": {
+      "mr": "कृत्रिम रंग नाही",
+      "pages": [
+        "product-peri-peri.html"
+      ]
+    },
+    "Puffed sorghum (jowar), peri-peri seasoning (spices, herbs, edible salt), sunflower oil.": {
+      "mr": "पफ केलेली ज्वारी, पेरी-पेरी मसाला (मसाले, वनस्पती, खाद्य मीठ), सूर्यफूल तेल.",
+      "pages": [
+        "product-peri-peri.html"
+      ]
+    },
+    "Sorghum Puffs — Tangy Tomato — MilletRush | Guruswad Ocean": {
+      "mr": "ज्वारी पफ्स — टँगी टोमॅटो — MilletRush | Guruswad Ocean",
+      "pages": [
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Sharp, sweet-sour tomato over air-puffed sorghum — the flavour that travels furthest with younger households.": {
+      "mr": "हवेवर पफ केलेल्या ज्वारीवर तिखट-आंबटगोड टोमॅटो — तरुण कुटुंबांत सर्वाधिक आवडणारी चव.",
+      "pages": [
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Tomato seasoning, no artificial colour": {
+      "mr": "टोमॅटो मसाला, कृत्रिम रंग नाही",
+      "pages": [
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Light enough for everyday snacking": {
+      "mr": "रोजच्या खाण्यासाठी पुरेसे हलके",
+      "pages": [
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Puffed sorghum (jowar), tomato seasoning (tomato powder, spices, edible salt), sunflower oil.": {
+      "mr": "पफ केलेली ज्वारी, टोमॅटो मसाला (टोमॅटो पावडर, मसाले, खाद्य मीठ), सूर्यफूल तेल.",
+      "pages": [
+        "product-tangy-tomato.html"
+      ]
+    },
+    "Shipping & Returns — Guruswad Ocean": {
+      "mr": "वाहतूक व परतावा — Guruswad Ocean",
+      "pages": [
+        "shipping-returns.html"
+      ]
+    },
+    "· Shipping": {
+      "mr": "· वाहतूक",
+      "pages": [
+        "shipping-returns.html"
+      ]
+    },
+    "How orders reach you, and what happens if something is wrong.": {
+      "mr": "ऑर्डर आपल्यापर्यंत कशी पोहोचते, आणि काही चुकल्यास काय होते.",
+      "pages": [
+        "shipping-returns.html"
+      ]
+    },
+    "Domestic despatch": {
+      "mr": "देशांतर्गत रवानगी",
+      "pages": [
+        "shipping-returns.html"
+      ]
+    },
+    "Retail orders are packed and handed to our courier partner within two working days. A tracking link is emailed, and sent on WhatsApp if you gave us a number.": {
+      "mr": "किरकोळ ऑर्डर दोन कामकाजाच्या दिवसांत पॅक करून आमच्या कुरिअर भागीदाराकडे दिल्या जातात. ट्रॅकिंग दुवा ईमेलने पाठवला जातो, आणि क्रमांक दिला असल्यास WhatsApp वरही.",
+      "pages": [
+        "shipping-returns.html"
+      ]
+    },
+    "Delivery times": {
+      "mr": "वितरण कालावधी",
+      "pages": [
+        "shipping-returns.html"
+      ]
+    },
+    "Metro addresses in Maharashtra usually receive orders in two to four working days; the rest of India in four to seven. Remote pin codes can take longer.": {
+      "mr": "महाराष्ट्रातील महानगरांतील पत्त्यांवर ऑर्डर साधारण दोन ते चार कामकाजाच्या दिवसांत पोहोचते; उर्वरित भारतात चार ते सात. दुर्गम पिन कोडना अधिक वेळ लागू शकतो.",
+      "pages": [
+        "shipping-returns.html"
+      ]
+    },
+    "Shipping charges": {
+      "mr": "वाहतूक शुल्क",
+      "pages": [
+        "shipping-returns.html"
+      ]
+    },
+    "Charges are calculated at checkout from the delivery pin code and order weight, and shown before payment.": {
+      "mr": "शुल्क वितरण पिन कोड व ऑर्डरच्या वजनावरून चेकआउटला मोजले जाते आणि पैसे भरण्यापूर्वी दाखवले जाते.",
+      "pages": [
+        "shipping-returns.html"
+      ]
+    },
+    "Bulk and export orders": {
+      "mr": "घाऊक व निर्यात ऑर्डर",
+      "pages": [
+        "shipping-returns.html"
+      ]
+    },
+    "Bulk and export consignments are quoted per shipment, with Incoterms, packaging and documentation agreed in the quotation. Use the Import & Export page to raise a request.": {
+      "mr": "घाऊक व निर्यात खेपांचे दर प्रति खेप दिले जातात; इन्कोटर्म्स, पॅकेजिंग व कागदपत्रे कोटेशनमध्ये ठरवली जातात. विनंतीसाठी आयात व निर्यात पान वापरा.",
+      "pages": [
+        "shipping-returns.html"
+      ]
+    },
+    "Damaged or incorrect goods": {
+      "mr": "खराब झालेला किंवा चुकीचा माल",
+      "pages": [
+        "shipping-returns.html"
+      ]
+    },
+    "Tell us within 48 hours of delivery, with photographs of the pack and the outer carton. We will replace the goods or refund them in full, including the return cost.": {
+      "mr": "वितरणानंतर ४८ तासांत, पॅक व बाहेरच्या खोक्याच्या छायाचित्रांसह आम्हाला कळवा. आम्ही माल बदलून देऊ किंवा परत पाठवण्याच्या खर्चासह पूर्ण परतावा देऊ.",
+      "pages": [
+        "shipping-returns.html"
+      ]
+    },
+    "Food safety and returns": {
+      "mr": "अन्नसुरक्षा व परतावा",
+      "pages": [
+        "shipping-returns.html"
+      ]
+    },
+    "Because these are food products, opened packs cannot be returned unless they are faulty. Unopened packs in original condition can be returned within seven days of delivery.": {
+      "mr": "ही अन्न उत्पादने असल्याने, दोष असल्याशिवाय उघडलेले पॅक परत घेतले जात नाहीत. मूळ स्थितीतील न उघडलेले पॅक वितरणानंतर सात दिवसांत परत करता येतात.",
+      "pages": [
+        "shipping-returns.html"
+      ]
+    },
+    "Refunds": {
+      "mr": "परतावा",
+      "pages": [
+        "shipping-returns.html"
+      ]
+    },
+    "Approved refunds are credited to the original payment method within five to seven working days of the return reaching us.": {
+      "mr": "मंजूर झालेला परतावा, परत आलेला माल आमच्यापर्यंत पोहोचल्यापासून पाच ते सात कामकाजाच्या दिवसांत मूळ पेमेंट पद्धतीवर जमा केला जातो.",
+      "pages": [
+        "shipping-returns.html"
+      ]
+    },
+    "Shipping, delivery and returns for MilletRush orders.": {
+      "mr": "MilletRush ऑर्डरसाठी वाहतूक, वितरण व परतावा.",
+      "pages": [
+        "shipping-returns.html"
+      ]
+    },
+    "MilletRush sorghum puffs, stone-ground millet flours and millet-based snacks, made from grain our own farmer network grows.": {
+      "mr": "MilletRush ज्वारी पफ्स, जात्यावर दळलेली श्रीअन्न पिठे आणि श्रीअन्न-आधारित स्नॅक्स — आमच्याच शेतकरी नेटवर्कने पिकवलेल्या धान्यापासून.",
+      "pages": [
+        "shop.html"
+      ]
+    },
+    "Terms of Use — Guruswad Ocean": {
+      "mr": "वापराच्या अटी — Guruswad Ocean",
+      "pages": [
+        "terms.html"
+      ]
+    },
+    "· Terms": {
+      "mr": "· अटी",
+      "pages": [
+        "terms.html"
+      ]
+    },
+    "Terms of Use": {
+      "mr": "वापराच्या अटी",
+      "pages": [
+        "terms.html"
+      ]
+    },
+    "The basis on which this website is provided.": {
+      "mr": "हे संकेतस्थळ कोणत्या आधारावर उपलब्ध आहे.",
+      "pages": [
+        "terms.html"
+      ]
+    },
+    "Using this site": {
+      "mr": "या संकेतस्थळाचा वापर",
+      "pages": [
+        "terms.html"
+      ]
+    },
+    "You are welcome to read, share and quote this site with attribution. You may not copy its design, photography or text for a competing commercial product.": {
+      "mr": "श्रेय देऊन हे संकेतस्थळ वाचण्यास, सामायिक करण्यास व उद्धृत करण्यास आपले स्वागत आहे. स्पर्धक व्यावसायिक उत्पादनासाठी याची रचना, छायाचित्रे किंवा मजकूर नकलता येणार नाही.",
+      "pages": [
+        "terms.html"
+      ]
+    },
+    "Specifications, pack sizes and availability are given in good faith and may change. Nothing on this site is a binding offer to supply; a contract is formed only when we confirm an order or quotation in writing.": {
+      "mr": "तपशील, पॅक आकार व उपलब्धता सद्भावनेने दिलेली असून ती बदलू शकते. या संकेतस्थळावरील काहीही पुरवठ्याचा बंधनकारक प्रस्ताव नाही; आम्ही ऑर्डर किंवा कोटेशन लेखी निश्चित केल्यावरच करार होतो.",
+      "pages": [
+        "terms.html"
+      ]
+    },
+    "Prices": {
+      "mr": "दर",
+      "pages": [
+        "terms.html"
+      ]
+    },
+    "Retail prices shown in the shop are in Indian Rupees and include GST where applicable. Export and bulk pricing is quoted separately against a request.": {
+      "mr": "दुकानात दाखवलेले किरकोळ दर भारतीय रुपयांत असून लागू असेल तिथे जीएसटीसह आहेत. निर्यात व घाऊक दर विनंतीनुसार स्वतंत्रपणे दिले जातात.",
+      "pages": [
+        "terms.html"
+      ]
+    },
+    "Enquiries and quotations": {
+      "mr": "चौकशी व कोटेशन",
+      "pages": [
+        "terms.html"
+      ]
+    },
+    "A quotation is valid for the period stated on it. Lead times are estimates and depend on harvest, processing capacity and shipping availability.": {
+      "mr": "कोटेशन त्यावर नमूद केलेल्या कालावधीपुरते वैध असते. पुरवठा कालावधी हे अंदाज असून ते पीक, प्रक्रिया क्षमता व जहाज उपलब्धतेवर अवलंबून असतात.",
+      "pages": [
+        "terms.html"
+      ]
+    },
+    "Intellectual property": {
+      "mr": "बौद्धिक संपदा",
+      "pages": [
+        "terms.html"
+      ]
+    },
+    "MilletRush and the MilletRush mark belong to Guruswad Ocean Private Limited. Third-party names appear only to identify their owners.": {
+      "mr": "MilletRush आणि MilletRush हे चिन्ह Guruswad Ocean Private Limited च्या मालकीचे आहे. इतरांची नावे केवळ त्यांच्या मालकांची ओळख पटवण्यासाठी वापरली आहेत.",
+      "pages": [
+        "terms.html"
+      ]
+    },
+    "Governing law": {
+      "mr": "लागू कायदा",
+      "pages": [
+        "terms.html"
+      ]
+    },
+    "These terms are governed by the laws of India, and the courts of Maharashtra have jurisdiction.": {
+      "mr": "या अटी भारतीय कायद्यांनुसार लागू होतात आणि महाराष्ट्रातील न्यायालयांना अधिकारक्षेत्र आहे.",
+      "pages": [
+        "terms.html"
+      ]
+    },
+    "Terms on which this website and its services are offered.": {
+      "mr": "हे संकेतस्थळ व त्याच्या सेवा कोणत्या अटींवर दिल्या जातात.",
+      "pages": [
+        "terms.html"
+      ]
+    }
+  }
+}
