@@ -1262,7 +1262,7 @@
    ]
   },
   "Crafted into MilletRush snacks, flours and ingredients people love.": {
-   "mr": "लोकांना आवडणारे मिलेटरश स्नॅक्स, पीठ आणि घटक.",
+   "mr": "लोकांना आवडणारे MilletRush स्नॅक्स, पीठ आणि घटक.",
    "pages": [
     "index.html"
    ]
@@ -3219,7 +3219,7 @@
    ]
   },
   "Millet processing": {
-   "mr": "मिलेट प्रक्रिया",
+   "mr": "श्रीअन्न प्रक्रिया",
    "pages": [
     "cfc-common-facility-centre.html",
     "index.html"
@@ -3356,7 +3356,7 @@
    ]
   },
   "MilletRush — everyday goodness, beautifully made.": {
-   "mr": "मिलेटरश — रोजचा पौष्टिकपणा, सुंदरपणे घडवलेला.",
+   "mr": "MilletRush — रोजचा पौष्टिकपणा, सुंदरपणे घडवलेला.",
    "pages": [
     "index.html"
    ]
@@ -4915,7 +4915,7 @@
    ]
   },
   "Shop MilletRush": {
-   "mr": "मिलेटरश खरेदी करा",
+   "mr": "MilletRush खरेदी करा",
    "pages": [
     "404.html",
     "about-us.html",
@@ -5450,7 +5450,7 @@
    ]
   },
   "The Millet Journal": {
-   "mr": "मिलेट जर्नल",
+   "mr": "श्रीअन्न पत्रिका",
    "pages": [
     "news.html"
    ]
@@ -5469,7 +5469,7 @@
    ]
   },
   "The brand our millet-based and value-added food products are sold under.": {
-   "mr": "आमची मिलेट-आधारित व मूल्यवर्धित खाद्य उत्पादने या ब्रँडखाली विकली जातात.",
+   "mr": "आमची श्रीअन्न-आधारित व मूल्यवर्धित खाद्य उत्पादने या ब्रँडखाली विकली जातात.",
    "pages": [
     "index.html"
    ]
@@ -6197,7 +6197,7 @@
    ]
   },
   "Your email for the Millet Journal": {
-   "mr": "मिलेट जर्नलसाठी आपला ईमेल",
+   "mr": "श्रीअन्न पत्रिकेसाठी आपला ईमेल",
    "pages": [
     "404.html",
     "about-us.html",
@@ -6499,6 +6499,10 @@
   "Growth that is shared at the <em>root</em>.": {
    "mr": "<em>मुळापर्यंत</em> पोहोचणारी प्रगती.",
    "note": "whole heading; <em> placed on the word Marathi emphasises, not always the last"
+  },
+  "Questions about this page? Write to us through the <a href=\"contact-us.html\">enquiry hub</a>.": {
+   "mr": "या पानाविषयी प्रश्न आहेत? <a href=\"contact-us.html\">चौकशी केंद्रामार्फत</a> आम्हाला लिहा.",
+   "note": "whole sentence; the postposition rides on the link text so the Marathi keeps its word order"
   },
   "Shared infrastructure, not a private <em>factory</em>.": {
    "mr": "सामायिक पायाभूत सुविधा, खासगी <em>कारखाना</em> नव्हे.",
