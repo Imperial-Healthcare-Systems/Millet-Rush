@@ -44,7 +44,7 @@ $gor_cart_count = function_exists( 'WC' ) && WC()->cart ? WC()->cart->get_cart_c
 	</div>
 </header>
 
-<div class="mega" id="mega" aria-hidden="true" inert>
+<div class="mega" id="mega" data-lenis-prevent aria-hidden="true" inert>
 	<div class="container mega__grid">
 		<nav aria-label="<?php esc_attr_e( 'Full menu', 'guruswad' ); ?>"><?php gor_menu( 'mega', gor_default_mega_menu(), 'mega__list' ); ?></nav>
 		<div class="mega__aside">

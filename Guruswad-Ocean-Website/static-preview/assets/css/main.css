@@ -1983,8 +1983,15 @@ html[lang^="mr"] .tagline-lux, [lang="mr"] .tagline-lux { letter-spacing: .06em;
    ========================================================================== */
 
 .mega {
-  align-items: center;                     /* was flex-end — the cause of the overflow */
+  /* Not align-items: center. A flex container that scrolls cannot reach
+     content centred past its top edge, so with eleven Marathi items the first
+     one was clipped off the top and unreachable. flex-start plus an auto
+     block margin on the child keeps it centred when it fits and scrollable
+     when it does not. */
+  align-items: flex-start;
   padding: calc(var(--header-h) + 2.5rem) 0 3rem;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
   background:
     radial-gradient(70% 55% at 82% 12%, rgba(227, 154, 34, .09), transparent 70%),
     var(--cream);
@@ -1993,7 +2000,12 @@ html[lang^="mr"] .tagline-lux, [lang="mr"] .tagline-lux { letter-spacing: .06em;
   grid-template-columns: minmax(0, 1.5fr) minmax(0, .9fr);
   gap: clamp(2.5rem, 7vw, 7rem);
   align-items: center;
+  margin-block: auto;      /* centred while it fits, scrolled once it does not */
 }
+
+/* The page behind must not scroll while the menu is over it. Only .search-open
+   did this; the menu left the document scrollable underneath. */
+.menu-open { overflow: hidden; }
 
 /* ---- 40.1 The list ------------------------------------------------------
    A scale that lands all ten items inside one screen, with the row height
